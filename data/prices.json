@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 21:48 UTC",
+  "last_updated": "2026-12-20 22:02 UTC",
   "total": 37,
   "ok": 37,
   "prices": {
@@ -7,45 +7,45 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "decimals": 0,
-      "price": 47240.33984375,
-      "change": 3.36,
-      "base": 45702.828125,
+      "price": 46414.03125,
+      "change": -1.35,
+      "base": 47046.83984375,
       "status": "ok"
     },
     "ETH": {
       "symbol": "ETH",
       "name": "Ethereum",
       "decimals": 0,
-      "price": 1563.469970703125,
-      "change": 3.21,
-      "base": 1514.7930908203125,
+      "price": 1537.22998046875,
+      "change": -1.67,
+      "base": 1563.358154296875,
       "status": "ok"
     },
     "SOL": {
       "symbol": "SOL",
       "name": "Solana",
       "decimals": 2,
-      "price": 60.369998931884766,
-      "change": 4.64,
-      "base": 57.69362258911133,
+      "price": 59.54999923706055,
+      "change": -1.21,
+      "base": 60.28197479248047,
       "status": "ok"
     },
     "BNB": {
       "symbol": "BNB",
       "name": "BNB",
       "decimals": 2,
-      "price": 455.1099853515625,
-      "change": 2.76,
-      "base": 442.8760986328125,
+      "price": 451.67999267578125,
+      "change": -0.51,
+      "base": 453.9971008300781,
       "status": "ok"
     },
     "XRP": {
       "symbol": "XRP",
       "name": "XRP",
       "decimals": 4,
-      "price": 0.7949000000953674,
-      "change": 3.23,
-      "base": 0.769993007183075,
+      "price": 0.7789000272750854,
+      "change": -1.85,
+      "base": 0.7935900092124939,
       "status": "ok"
     },
     "GOLD": {
@@ -53,26 +53,26 @@
       "name": "Gold Spot",
       "decimals": 2,
       "price": 3677.89990234375,
-      "change": -1.52,
-      "base": 3734.60009765625,
+      "change": 0,
+      "base": 3677.89990234375,
       "status": "ok"
     },
     "SILVER": {
       "symbol": "SILVER",
       "name": "Silver",
       "decimals": 2,
-      "price": 42.74599838256836,
-      "change": -1.33,
-      "base": 43.321998596191406,
+      "price": 43.138999938964844,
+      "change": 0,
+      "base": 43.138999938964844,
       "status": "ok"
     },
     "OIL": {
       "symbol": "OIL",
       "name": "WTI Crude",
       "decimals": 2,
-      "price": 81.25,
-      "change": -0.32,
-      "base": 81.51000213623047,
+      "price": 80.69000244140625,
+      "change": 0,
+      "base": 80.69000244140625,
       "status": "ok"
     },
     "NATGAS": {
@@ -80,17 +80,17 @@
       "name": "Natural Gas",
       "decimals": 3,
       "price": 3.571000099182129,
-      "change": -1.0,
-      "base": 3.6070001125335693,
+      "change": 0,
+      "base": 3.571000099182129,
       "status": "ok"
     },
     "COPPER": {
       "symbol": "COPPER",
       "name": "Copper",
       "decimals": 3,
-      "price": 5.382999897003174,
-      "change": -0.53,
-      "base": 5.411499977111816,
+      "price": 5.449999809265137,
+      "change": 0,
+      "base": 5.449999809265137,
       "status": "ok"
     },
     "DXY": {
@@ -98,8 +98,8 @@
       "name": "Dollar Index",
       "decimals": 2,
       "price": 106.29000091552734,
-      "change": 0.23,
-      "base": 106.05000305175781,
+      "change": 0,
+      "base": 106.29000091552734,
       "status": "ok"
     },
     "US10Y": {
@@ -135,8 +135,8 @@
       "symbol": "GBPUSD",
       "name": "British Pound / US Dollar",
       "decimals": 4,
-      "price": 1.2772045135498047,
-      "change": -0.16,
+      "price": 1.2782330513000488,
+      "change": -0.08,
       "base": 1.2792304754257202,
       "status": "ok"
     },
@@ -144,17 +144,17 @@
       "symbol": "USDJPY",
       "name": "US Dollar / Yen",
       "decimals": 2,
-      "price": 161.49600219726562,
-      "change": -0.4,
-      "base": 162.1439971923828,
+      "price": 161.70899963378906,
+      "change": 0.13,
+      "base": 161.49600219726562,
       "status": "ok"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "US Dollar / Turkish Lira",
       "decimals": 2,
-      "price": 51.3650016784668,
-      "change": -0.08,
+      "price": 51.399200439453125,
+      "change": -0.01,
       "base": 51.406471252441406,
       "status": "ok"
     },
@@ -198,18 +198,18 @@
       "symbol": "ES",
       "name": "S&P 500 Futures",
       "decimals": 2,
-      "price": 7215.06005859375,
-      "change": 0.26,
-      "base": 7196.25,
+      "price": 7372.0,
+      "change": 0,
+      "base": 7372.0,
       "status": "ok"
     },
     "NQ": {
       "symbol": "NQ",
       "name": "Nasdaq Futures",
       "decimals": 2,
-      "price": 27370.6796875,
-      "change": -0.06,
-      "base": 27385.75,
+      "price": 28118.25,
+      "change": 0,
+      "base": 28118.25,
       "status": "ok"
     },
     "DAX": {
@@ -243,9 +243,9 @@
       "symbol": "NIKKEI",
       "name": "Japan Nikkei 225",
       "decimals": 2,
-      "price": 60482.3515625,
+      "price": 60482.35,
       "change": 1.2,
-      "base": 59765.9609375,
+      "base": 59766.0,
       "status": "ok"
     },
     "SHCOMP": {
