@@ -1,18 +1,216 @@
 {
-  "last_updated": "2026-12-24 00:38 UTC",
+  "last_updated": "2026-12-24 07:00 UTC",
   "source": "Yahoo Finance via yfinance",
   "total": 28,
   "news": [
     {
-      "id": "2d0fbc51-6365-3539-80aa-d48d657375e7",
+      "id": "0e255008-54a2-3a83-8dc3-aa816ebc540d",
+      "asset": "BTC",
+      "asset_name": "Bitcoin",
+      "title": "Bitcoin holds near $47,600 as quantum-security push expands to banks",
+      "summary": "Investing.com -- Bitcoin held near $47,600 during Thursday’s Asian session after retreating from a rally above $49,000 earlier in the week, as Anthropic’s research into quantum-resistant cryptography helped ease concerns over blockchain security, while a fresh push by U.S. lawmakers put pressure on traditional financial institutions to prepare for similar threats.",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-47-600-064129909.html",
+      "thumbnail": "",
+      "published_at": "2026-12-24T06:41:29Z"
+    },
+    {
+      "id": "65dc6def-1035-3970-8b3f-6ebd84a9c8d7",
+      "asset": "TSLA",
+      "asset_name": "Tesla",
+      "title": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
+      "summary": "The trio’s net worth increased about 50% each in 2026, according to Bloomberg.",
+      "source": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/musk-bezos-dell-ellison-ai-billionaire-winner-loser-2026-net-worth/cNdkknZRa7Z",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/3dd1baaf5e7b4299b36a4ce3cfcf85f5d9228f8e8f3f77516fb05144d40a2f5e/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F704a9fb898a42ba80867d6a402e5c935",
+      "published_at": "2026-12-24T06:19:38Z"
+    },
+    {
+      "id": "07ae2fdc-5601-3c8d-9a6d-97b17bd1b24a",
       "asset": "NVDA",
       "asset_name": "Nvidia",
-      "title": "Why Hub Group Stock Dived by Almost 12% Today",
-      "summary": "Its accounting firm is stepping down, citing concerns over the company's conduct.",
+      "title": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
+      "summary": "OpenAI's new GPT-Ada model is reported to improve the efficiency of Advanced Micro Devices (NasdaqGS:AMD) chips for AI workloads. The software release narrows the historical gap between AMD and Nvidia in AI tooling used to run large language models. Enterprise and data center customers now have a new way to deploy AI models on AMD hardware without changing existing AI architectures. GPT-Ada support for AMD hardware is only part of the story, since investors still need to weigh broader AI...",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-060958466.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/7b46c98b286ee19f7092de67c79fa9b5d745becc1ca60f74d76495b3cad8f8e5/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff1716bae095cc56d6b753ec29493a67a.jpg",
+      "published_at": "2026-12-24T06:09:58Z"
+    },
+    {
+      "id": "f783c660-a12a-3880-b702-9b52945672d5",
+      "asset": "BTC",
+      "asset_name": "Bitcoin",
+      "title": "Bitcoin’s Santa Rally Faces A Hurdle – Coinbase Premium Turns Negative Again As Traders Dump At A Loss",
+      "summary": "Bitcoin is trading at a discount on Coinbase relative to Binance, indicating continued selling pressure from U.S.-based investors, according to CryptoQuant data.",
+      "source": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-santa-rally-2026-coinbase-premium-us-demand/cNdkk94Ra7m",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/cad262eb597835a57964f0affee9f1ee2731405daaf88206b485f4103a6c9b54/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fdd12a2cbfbcf0ad20876fbdc6f4cadb6.jpg",
+      "published_at": "2026-12-24T06:05:49Z"
+    },
+    {
+      "id": "220dadb1-8065-3ea9-83e3-2758525a6ed2",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
+      "summary": "The rules that pick the stocks in your growth fund are not necessarily the ones that built its track record. That matters when you compare funds.",
       "source": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/23/why-hub-group-stock-dived-by-almost-12-today/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/32bf2ee49aff340af015c3cffe3ed47e7866954a241bcebead2d087018b118a9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F37c32d2e98115ce46f89aa29d4af3aad.jpg",
-      "published_at": "2026-12-24T00:31:31Z"
+      "url": "https://www.fool.com/investing/2026/12/24/sp-500-growth-index-changed-its-rules-heres-what-means-for-millions-of-investors/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/df6c8d2afdca252defe07d5a622bb8ff83d5b7bd802886ad44dec8aea6fca043/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fca7892e0b5fdd5a16a8c8340eb33ed36.jpg",
+      "published_at": "2026-12-24T05:37:48Z"
+    },
+    {
+      "id": "7282caa8-912c-3131-a317-d4864a351f13",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "Zacks Investment Ideas feature highlights: Lattice",
+      "summary": "Lattice have been highlighted in this Investment Ideas article.",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-052700155.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/05056b093721e2988ab9e04d4cc2744fca852a631755bff3492a50b763dbe2df/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F197b5c2fa3339542af117a4a723e66a2.jpg_up.jpg",
+      "published_at": "2026-12-24T05:27:00Z"
+    },
+    {
+      "id": "791e817c-cc1b-3ebb-bd8f-72cf0ef05006",
+      "asset": "AAPL",
+      "asset_name": "Apple",
+      "title": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside",
+      "summary": "AI monetization, strong iPhone demand and U.S. manufacturing investments support Apple’s growth.",
+      "source": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-fourth-year--gains-yorkville-ives-bulis-apple-siri-ai-iphone/cNdkS59Ra70",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/c4b4ffc3614054b744dd44b56cf38c08bf7ae8a2aceaf3ed40a555b94f19cc77/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F5ccac019eece17ab4ad5b58fde5a1735.jpg",
+      "published_at": "2026-12-24T05:22:47Z"
+    },
+    {
+      "id": "32f8cdcd-c71c-3a9f-b895-408c0f48cbb3",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "Megaspeed International to be charged in Singapore court on Monday",
+      "summary": "(Corrects third bullet point with sourcing for charges; adds media packaging information) SINGAPORE, Dec ‌24 () - Singapore cloud firm Megaspeed will ‌be charged on Monday with offences linked to the handling ​of criminal proceeds, according to court records filed to the country's online case management system.",
+      "source": "Reuters",
+      "url": "https://finance.yahoo.com/news/megaspeed-international-charged-singapore-court-051034203.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/b2ab5d6c82f63530bf0b0e4ec84813c24319e8962a7e1600b59577bbfe9f2dad/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fc59f6862c2cefb1cedcff59907933771.jpg_up.jpg",
+      "published_at": "2026-12-24T05:15:28Z"
+    },
+    {
+      "id": "b080dd39-f0c8-3953-80c0-fb3a22fe6227",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "Asian shares advance on US-China trade truce extension and a rally by US stocks",
+      "summary": "HONG KONG (AP) — Asian shares mostly climbed Thursday after U. stocks rose and the Trump administration said Washington and Beijing agreed to extend their trade truce for six months until July.",
+      "source": "Associated Press",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-us-china-050347111.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/491ed5ae5b730b04399a7ae17534bea685209d86f6ac3a33dcf0188710310cf0/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fbaff5c96b5b4e6965d372e87588b2dae.jpg",
+      "published_at": "2026-12-24T05:03:47Z"
+    },
+    {
+      "id": "2c598dd3-ec0f-3ec7-b6e0-bb8138bb36b4",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "Can GPGI (GPGI) Still Be Undervalued On Book Value?",
+      "summary": "GPGI has seen a very large share price gain over the past few years, which naturally puts a spotlight on whether its current US$17.35 price is still grounded in the strength of its book value. With fresh product news in the in-vehicle AI space adding another layer to the story, the question for you is how much of that is already reflected on the balance sheet. GPGI has delivered roughly a 3x return over 3 years, so a lot of long term optimism is already baked into the stock and now invites...",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gpgi-gpgi-still-undervalued-book-042058556.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/9f65c1d66a56b919d22c8ec4a4961b996d0535449db38640f0924b51255482dd/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fad223a120cc7c9b90e421b55c40b98f1.jpg",
+      "published_at": "2026-12-24T04:20:58Z"
+    },
+    {
+      "id": "abdcab05-70da-394e-99b9-dc7dc4168645",
+      "asset": "GOLD",
+      "asset_name": "Gold",
+      "title": "Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious",
+      "summary": "Investing.com -- Gold prices were mixed late Wednesday, with spot bullion edging higher after earlier losses, as investors assessed stronger U.S. consumer spending and fresh inflation data for clues on the Federal Reserve’s interest-rate trajectory.",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-u-spending-040802181.html",
+      "thumbnail": "",
+      "published_at": "2026-12-24T04:08:02Z"
+    },
+    {
+      "id": "528fcedc-b9f2-3a64-a7cc-b0572987dae9",
+      "asset": "ETH",
+      "asset_name": "Ethereum",
+      "title": "Tom Lee Defends $188M Bitmine Pay Package, But SEC Filing Reveals Millions In Cash Awards Without Performance Targets",
+      "summary": "Bitmine paid Tom Lee $15 million in January and $3 million last December, according to its proxy filing.",
+      "source": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-bitmine-188-million-compensation-package-retail-backlash-bmnr-stock/cNdk05zRa7X",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/d989c84ac4b67001e4cfc6975147090855578a42dccc249d6de7a6ac459988c2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fd58df432690d0e386d27b449ac305eed.jpg",
+      "published_at": "2026-12-24T04:07:57Z"
+    },
+    {
+      "id": "f6bdda26-a13a-3246-a49c-8c23e955425d",
+      "asset": "TSLA",
+      "asset_name": "Tesla",
+      "title": "Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mind About the Stock.",
+      "summary": "Rivian's new model is selling well, but a lot is riding on the R2's success.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/23/rivian-reports-fourth-quarter-deliveries-in-early-january-heres-the-number-that-would-change-my-mind-about-the-stock/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/62f6e552e1ceaf4c80d3c2cf290bc42a881f2b0e2a3f6be9982ee8c9ad2cbfeb/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F895ae9cb8309a1c5255f4c718a3be4f8.jpg",
+      "published_at": "2026-12-24T04:05:02Z"
+    },
+    {
+      "id": "961f5739-94fa-3a40-ac90-6236198e8ce0",
+      "asset": "TSLA",
+      "asset_name": "Tesla",
+      "title": "Elon Musk May be Pulling the Plug on Tesla’s Cybertruck, but Prices of Used Models Have Soared 21% in Three Months to Above $97,000",
+      "summary": "Quick Read Used Tesla Cybertruck listings have climbed 21.48% in 90 days to an average asking price of $97,047, bucking a broader used-car market that has declined. The increase follows Tesla’s plan to wind down Cybertruck production to prioritize its...",
+      "source": "Benzinga",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-may-pulling-plug-033006064.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/4ada46d9d1f5dca9fa04fe7041d3f829fd5b1cd4569325a665cd54b1d94c0543/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F132ccc7a4e38a797f138f63f704096bc.jpg",
+      "published_at": "2026-12-24T03:30:06Z"
+    },
+    {
+      "id": "08359d63-0109-3fce-8a00-98ee2aed2c17",
+      "asset": "MSFT",
+      "asset_name": "Microsoft",
+      "title": "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
+      "summary": "At 4:05 PM on Nov. 18, Palo Alto Networks reported earnings. Within ten minutes six other stocks were rising, and three of its largest competitors were not. A list in its annual report separates them, and an investor who had read it could have made money by morning.",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/02964386f315a0cbfca8ecd83dc25e12f587a2518b8928693ffb909b0f423251/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fa845967fa359511a4eac2b4b30b20dc4.jpg",
+      "published_at": "2026-12-24T02:36:51Z"
+    },
+    {
+      "id": "80169fcf-64c9-311a-a350-fa586262da73",
+      "asset": "OIL",
+      "asset_name": "WTI Crude",
+      "title": "Oil extends losses as traders weigh Middle East risks against resilient supply",
+      "summary": "Investing.com-- Oil prices fell on Thursday after sliding more than 3% in the previous session, as investors weighed persistent concerns over shipping security in the Middle East against signs that crude flows through the Strait of Hormuz remained resilient.",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/energy/articles/oil-holds-losses-traders-weigh-023224747.html",
+      "thumbnail": "",
+      "published_at": "2026-12-24T02:32:24Z"
+    },
+    {
+      "id": "e3e040c8-34d4-3ec8-aa86-f71af7a253ef",
+      "asset": "BTC",
+      "asset_name": "Bitcoin",
+      "title": "How Rare Could Owning One Whole Bitcoin Eventually Become?",
+      "summary": "Bitcoin has slid far from its highs, yet a halving, a government reserve, and corporate vaults keep pulling coins off the market. Who will actually be able to hold a whole one, and what would have to happen first?",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/how-rare-could-owning-one-whole-bitcoin-eventually-become/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/dd50022b759a4c553fe22a70ef2c1180655bcebd4548d80b3b03ef6541d33866/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F528a78541f043b7fa38c35e38831efbd.jpg",
+      "published_at": "2026-12-24T02:23:11Z"
+    },
+    {
+      "id": "482a22e7-6332-358e-89ab-4d625c214b3a",
+      "asset": "OIL",
+      "asset_name": "WTI Crude",
+      "title": "Asian stocks track Wall Street higher as tech enjoys bounce",
+      "summary": "Asian stocks rose Thursday, tracking a rally across Wall Street as Donald Trump weighs using his veto on a bipartisan chip export bill that has sparked threats of retaliation from China and fanned fears of a trade war.With the fragile truce with China in mind, Trump said Tuesday he was still deciding whether to veto the legislation.",
+      "source": "AFP",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-street-022051354.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/2a6fa8813fab07de4560fe7d00257a1912a442b7bf417abe473595616b575043/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F823ca5c513891cbd41014840219236e0.jpg_up.jpg",
+      "published_at": "2026-12-24T02:20:51Z"
+    },
+    {
+      "id": "3a8d2920-e6b5-3711-8808-3ac61fa2c253",
+      "asset": "GOLD",
+      "asset_name": "Gold",
+      "title": "Why Seabridge Gold Was a Golden Stock on Wednesday",
+      "summary": "The company reported notable progress on the regulatory front for a major play in British Columbia.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/23/why-seabridge-gold-was-a-golden-stock-on-wednesday/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/44e4308c666c206a22dd26378d9f39e4b596b4833210ab8d29d7f9b19cf5bc19/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F29791dd25389b6aa14c268114bc56a9e.jpg",
+      "published_at": "2026-12-24T01:05:57Z"
     },
     {
       "id": "b21c76b3-1ef2-35a0-8bc3-f59990274d7e",
@@ -26,17 +224,6 @@
       "published_at": "2026-12-24T00:14:08Z"
     },
     {
-      "id": "5e977133-edcc-3ab0-88fd-56495d6c55bf",
-      "asset": "NVDA",
-      "asset_name": "Nvidia",
-      "title": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
-      "summary": "Altimeter Capital has jumped back into Nvidia and CoreWeave, arguing that recent market turmoil has pushed their valuations into bargain territory, founder Brad Gerstner told CNBC in an interview.",
-      "source": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/df7604ebe93f820f8e043c7b903540ac8e4b5788fd2ba1e77ed92e1b9c756db2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fdcf41458134bc3b22a638b0b625527fe.jpg_up.jpg",
-      "published_at": "2026-12-24T00:03:19Z"
-    },
-    {
       "id": "cc338304-7b47-34db-8e34-4b3e07eccebf",
       "asset": "BTC",
       "asset_name": "Bitcoin",
@@ -46,17 +233,6 @@
       "url": "https://www.thestreet.com/crypto/investing/two-thirds-of-crypto-etfs-earn-less-than-it-costs-to-run-them",
       "thumbnail": "https://s.yimg.com/lo/mysterio/api/0bec638a794736db7e560da707894ab831c08e418f972259f67b0425e8b38490/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F8ecc73e5d60dc01e60ee0f7b102f3366.jpg",
       "published_at": "2026-12-24T00:00:00Z"
-    },
-    {
-      "id": "e81578eb-aab8-3ee7-8007-6e1b5afca9a0",
-      "asset": "NVDA",
-      "asset_name": "Nvidia",
-      "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
-      "summary": "SPCX shares closed up 3% after rising as much as 6% intraday on Wednesday, driven by multiple catalysts.",
-      "source": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/space-x-shorts-lose-700-m-after-dual-starship-catch-and-report-of-250-b-nvidia-chip-buy-says-s3-partners-longs-gain-1-9-b/cNd1cFlRa75",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/350b251c51c96bff5ca1f03bfd6aaa2b9870700286417b3f0377a0e9faf8bd47/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fb8211041e259a9641f4674777488e736.jpg",
-      "published_at": "2026-12-23T23:55:38Z"
     },
     {
       "id": "5130f94e-e8ca-38cf-b514-14ffb7e4298d",
@@ -79,17 +255,6 @@
       "url": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P",
       "thumbnail": "https://s.yimg.com/lo/mysterio/api/db1266d98d911c7fdd3387bbbd11a8a1b4c69955b58f31f9f61ff86fd9d4638c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F1a8ad7612ae760b6511cd1d964b85412.jpg",
       "published_at": "2026-12-23T23:39:20Z"
-    },
-    {
-      "id": "bb858a30-3b80-3656-aa28-bf2fcb12f2d9",
-      "asset": "NVDA",
-      "asset_name": "Nvidia",
-      "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
-      "summary": "The chipmaker's investments have helped sustain demand for its own hardware, but growing concerns over AI financing could force it to become more selective in 2027.",
-      "source": "International Business Times",
-      "url": "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/2fc558a3351e3ea5d65b74435cbbe9578385629936c595f6f568d1f9bd649aaf/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finternational_business_times_990%2F7bf253b369072ab8994f19241a894676.jpg",
-      "published_at": "2026-12-23T23:35:01Z"
     },
     {
       "id": "71c6472b-c598-3ae2-995a-482d49586983",
@@ -136,180 +301,15 @@
       "published_at": "2026-12-23T23:14:27Z"
     },
     {
-      "id": "9333c6a1-edc2-34f3-ac88-4c1c461658cd",
-      "asset": "GOLD",
-      "asset_name": "Gold",
-      "title": "Small Caps Watch: ASX small caps extend gains as copper funding and critical minerals drilling feature",
-      "summary": "Australian small caps extended their gains on Wednesday, with the S&P/ASX Small Ordinaries Index (XSO) climbing 21.40 points, or 0.66%, to 3,251.70. The index has gained 79.60 points, or 2.51%, over the past five trading sessions, maintaining positive momentum heading into the Christmas...",
-      "source": "Proactive",
-      "url": "https://www.proactiveinvestors.com/companies/news/1104055/small-caps-watch-asx-small-caps-extend-gains-as-copper-funding-and-critical-minerals-drilling-feature-1104055.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/cbed847a31d93287d55d83d70bd54e11aadfd24a8c3c6408db16c42503d90c1a/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fproactive_us_504%2F59515a5e2ab7ca606ca0a37dbedff229.jpg",
-      "published_at": "2026-12-23T23:00:00Z"
-    },
-    {
-      "id": "94bf6c6b-b24a-32ce-95d3-cb9b7ff13bca",
-      "asset": "MSFT",
-      "asset_name": "Microsoft",
-      "title": "ChatGPT faces backlash over a change to its $20 subscription",
-      "summary": "Frustrated subscribers are questioning what they’re paying for.",
-      "source": "TheStreet",
-      "url": "https://www.thestreet.com/investing/chatgpt-faces-backlash-over-a-change-to-its-20-subscription",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/7d7419665359010ebfcecf87f388d9fe11c9a25be978d5e91c60e95691c098a7/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F0a9180bb8b63c97ab59c81ed227de382.jpg",
-      "published_at": "2026-12-23T22:47:00Z"
-    },
-    {
-      "id": "ed36067d-03ae-3ec9-915b-ae2bd0213077",
-      "asset": "BTC",
-      "asset_name": "Bitcoin",
-      "title": "Did Tesla Really Sell 75% of Its Bitcoin?",
-      "summary": "Tesla's Bitcoin dump made headlines years ago, yet the story keeps resurfacing every earnings season. Filings reveal what the company still holds today, and whether those leftover coins carry any real weight for the crypto market.",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/did-tesla-really-sell-75-of-its-bitcoin/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/67f1e4002ae4d1f3f158f74ab4e5aaf59d57b981a3e1d05e7cf44633a26dcc4c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F80cdfeb8860e30d2afa187139c96a248.jpg",
-      "published_at": "2026-12-23T22:39:03Z"
-    },
-    {
-      "id": "2231bc32-bb76-4631-bb99-a38c82d998e8",
-      "asset": "TSLA",
-      "asset_name": "Tesla",
-      "title": "Robinhood just handed CEO Vlad Tenev an improbable Elon Musk-style pay package",
-      "summary": "Robinhood Markets just disclosed that it's giving CEO Vlad Tenev an Elon Musk-style pay package that could be worth more than $17 billion if the investing platform hits a series of ambitious milestones, including a more-than-tenfold increase in its stock price.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/robinhood-just-handed-ceo-vlad-tenev-an-improbable-elon-musk-style-pay-package-223533104.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/ce27fd413b9c401936d437d5ff38eacf250251612fe4c26644521e269346dd2b/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F10e8df0f-34a7-47ff-ba7d-8de41db1de23",
-      "published_at": "2026-12-23T22:35:33Z"
-    },
-    {
-      "id": "b4da59db-6df3-393c-b55c-1b2dce3f9d07",
-      "asset": "MSFT",
-      "asset_name": "Microsoft",
-      "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
-      "summary": "Dan Ives was among the analysts backing Anthropic as the shares gained ground in the session, today, Dec. 23, 2026.",
-      "source": "Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/07da0cf394a4de80aee48bc101a5e5f843e864df164e0ceaa9251145ea8f8dfb/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F4d73722aed007852da12e460cfc912ac.png",
-      "published_at": "2026-12-23T22:26:40Z"
-    },
-    {
-      "id": "0064b0e5-4504-38ac-b5b7-75f06084ba6f",
-      "asset": "GOLD",
-      "asset_name": "Gold",
-      "title": "Majestic Gold Completes Acquisition of 25% Stake in Lion One Metals' JV Company For $29.9 Million",
-      "summary": "Majestic Gold (MJS.V) has acquired a 25% equity stake in joint-venture company American Eagle Resour",
-      "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/majestic-gold-completes-acquisition-25-221950367.html",
-      "thumbnail": "",
-      "published_at": "2026-12-23T22:19:50Z"
-    },
-    {
-      "id": "89771126-ac26-3e33-b2ec-850715ff89a5",
-      "asset": "GOLD",
-      "asset_name": "Gold",
-      "title": "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound",
-      "summary": "Wall Street regained momentum as falling oil prices and a recovery in technology stocks helped lift major indexes despite lingering inflation and trade concerns.",
-      "source": "Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/f63ed9b85198cf156f48a12bb6edba15e595b567ebbd6097dc57fd83e7e226d3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F6f410fd58c1241e3ba48c71bb34b9796.png",
-      "published_at": "2026-12-23T22:19:38Z"
-    },
-    {
-      "id": "29ac5006-6679-3afe-9984-6d2b8233367f",
-      "asset": "MSFT",
-      "asset_name": "Microsoft",
-      "title": "Microsoft CEO flags a costly new threat facing businesses",
-      "summary": "A new challenge is emerging for corporate America, and even the biggest technology companies are struggling to keep pace.",
-      "source": "TheStreet",
-      "url": "https://www.thestreet.com/technology/microsoft-ceo-flags-cybersecurity-ai-attacks",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/6567e4c1f96eefa78e92e487bd827650642f90db0fab0f6c6b75929cd80faad3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F6fb8bcc9e2479e58a9b1b560b5f1b363.jpg",
-      "published_at": "2026-12-23T22:17:00Z"
-    },
-    {
-      "id": "306f1063-86c3-3ecc-9ede-32b80f16832f",
-      "asset": "TSLA",
-      "asset_name": "Tesla",
-      "title": "He Trusts His EV’s Self-Driving at 66, and After the Fatal Accident a Jury Adds $8 Million to Punish the Carmaker. That Money Goes to His Estate, and the IRS Treats It as Income at the Top Tax Rate",
-      "summary": "A jury punishes an automaker with $8 million, and the dead driver's family expects a windfall. Then the IRS and Medicare each claim a cut, and one executor decision determines how much of it survives.",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/personal-finance/2026/12/23/he-trusts-his-evs-self-driving-at-66-and-after-the-fatal-accident-a-jury-adds-8-million-to-punish-the-carmaker-that-money-goes-to-his-estate-and-the-irs-treats-it-as-income-at-the-top-tax-rate/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/b760b47a4461bd3f09a037dce335ba1163e7a1d2245fb2fe7aaa573190872e53/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fb15057a202c30e040eee1f7565755b86.jpg",
-      "published_at": "2026-12-23T22:03:04Z"
-    },
-    {
-      "id": "577dcfbe-ad8a-3e36-b246-f2072d04cd20",
+      "id": "3c7ac7ed-6190-3555-9ffb-d76860121cf3",
       "asset": "OIL",
       "asset_name": "WTI Crude",
-      "title": "Update: US Equity Indexes Rise as Trump Admin Extends Trade Truce With China by 6 Months to Avoid Economic Disruption",
-      "summary": "(Updates with the latest financial information and oil prices, world markets update, and corporate s",
-      "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-rise-trump-215459424.html",
-      "thumbnail": "",
-      "published_at": "2026-12-23T21:54:59Z"
-    },
-    {
-      "id": "66833c8d-9769-349f-82a2-fbc945992449",
-      "asset": "ETH",
-      "asset_name": "Ethereum",
-      "title": "Prediction: How High Could XRP Realistically Go by 2030?",
-      "summary": "XRP has shed more than half its value this year, yet its record high still tugs at investors. Growing token supply, stalled ledger upgrades, and ETF outflows complicate the math, and three very different 2030 outcomes emerge.",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/prediction-how-high-could-xrp-realistically-go-by-2030/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/037db1fa20ebc5ab4360975638f5d9f55bcb74d2b7165c23d528780b4c493728/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Ff0133492a0f769e8b1dfd5e1e2091026.jpg",
-      "published_at": "2026-12-23T21:53:46Z"
-    },
-    {
-      "id": "5f81d5b2-de2f-3625-8a15-911ff3636eb8",
-      "asset": "BTC",
-      "asset_name": "Bitcoin",
-      "title": "Peter Schiff warns Saylor’s company of bankruptcy",
-      "summary": "The economist wants the company to dump enough Bitcoin to clear its preferred stock and convertible notes.",
-      "source": "TheStreet",
-      "url": "https://www.thestreet.com/crypto/markets/peter-schiff-warns-saylors-company-of-bankruptcy",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/402c4ab29c846b3cd020e905ea1400d8946cf0cda35f37520e9a1ec9e30c65ab/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F08f058abc2a2ab33a09185c73546741e.jpg",
-      "published_at": "2026-12-23T21:50:00Z"
-    },
-    {
-      "id": "d99d0c43-ba29-4fb8-a1ec-847ba421798c",
-      "asset": "TSLA",
-      "asset_name": "Tesla",
-      "title": "Tesla delivers its first Cybercab to a private owner",
-      "summary": "Tesla (TSLA) delivered its first Cybercab to a customer in Austin, Texas. Yahoo Finance Senior Autos Reporter and Senior Business Reporter Brooke DiPalma break down the story.",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/4e5415271c418f85ba5f3fd639d702d3132fdfc02438a11324d081ba12d87b75/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1798062404208_6951.jpg_54ce74d2d01d9b35e159e9efa536ddfaefc2a8bbee808bbde7f1566b3505abb2.jpg",
-      "published_at": "2026-12-23T21:47:17Z"
-    },
-    {
-      "id": "39455815-4779-3982-a130-eea76f9aa7b2",
-      "asset": "BTC",
-      "asset_name": "Bitcoin",
-      "title": "Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear?",
-      "summary": "Bitcoin climbed 7% this week, yet the crowd's mood barely budged. Traders call panic a contrarian buy signal, but a closer look at how the index is built reveals why this one may be hiding more than it shows.",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/bitcoin-is-recovering-why-is-crypto-market-sentiment-still-in-extreme-fear/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/94fe0bf1ad3f258a4a062022152e6e741b766ba21752af13515f713f9d1fc064/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F95d0aba24af91aca4c083a98e5007977.jpg",
-      "published_at": "2026-12-23T21:36:51Z"
-    },
-    {
-      "id": "cac0986c-4f5d-372f-948a-f40d3a2c15f8",
-      "asset": "AAPL",
-      "asset_name": "Apple",
-      "title": "Jim Cramer’s 5 Stocks to Gift a Child for the Next 10 to 20 Years",
-      "summary": "Jim Cramer says to split a child's gift evenly across five stocks, but two of them have never turned a profit and one just stumbled on day one. Which picks carry the real risk for the next two decades?",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/23/jim-cramers-5-stocks-to-gift-a-child-for-the-next-10-to-20-years/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/27569540495e92f15c51b63cdd454e077f287136f9ee566f73b5430c6b978fc5/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F2c38ba9cf95e8a29d4ce8025b517bc6b.jpg",
-      "published_at": "2026-12-23T21:32:56Z"
-    },
-    {
-      "id": "057196be-d2dc-36bf-99a2-1ec4e1f6c3ea",
-      "asset": "BTC",
-      "asset_name": "Bitcoin",
-      "title": "Charles Schwab Calls XRP a “Show-Me Story.” What Would Change Its View?",
-      "summary": "Ripple keeps signing banks like BNY and BBVA, yet XRP's price refuses to follow. Schwab sees a gap between the company's growth and the token's fate, and four missing milestones could decide whether that gap closes.",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/charles-schwab-calls-xrp-a-show-me-story-what-would-change-its-view/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/807e2e22af9fc0a85ba0ce8d346c9ed0345a14c9f66d8b95eb4645cb2e39a32b/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F21fc1e5daa13517cacfb4317d3c4595b.jpg",
-      "published_at": "2026-12-23T21:32:46Z"
+      "title": "Soybeans Rally Back into Wednesday’s Close",
+      "summary": "Soybeans were up 11 ½ to 17 ¾ cents higher on the session. The cmdtyView national average Cash Bean price was up a 18 cents at $12.31 1/2. Soymeal futures were back up $2.90 to $5.20 in the nearbys, with Soy Oil futures ending 2 to 11 points higher on...",
+      "source": "Barchart",
+      "url": "https://www.barchart.com/story/news/9420328/soybeans-rally-back-into-wednesdays-close",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/cf211d46f061fd7412a802b90d853ee4732ad1f01045c346111d7b5f8238ed83/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbarchart_com_477%2F49abfa71445370152af353463593f744.jpg",
+      "published_at": "2026-12-23T23:13:00Z"
     }
   ]
 }
