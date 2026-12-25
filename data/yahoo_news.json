@@ -1,8 +1,217 @@
 {
-  "last_updated": "2026-12-24 20:27 UTC",
+  "last_updated": "2026-12-25 00:33 UTC",
   "source": "Yahoo Finance via yfinance",
   "total": 28,
   "news": [
+    {
+      "id": "0edcd801-cc22-3de8-9e56-c9a83b5599cd",
+      "asset": "BTC",
+      "asset_name": "Bitcoin",
+      "title": "How Two Bitcoin Address Types Could Revive the Fight Over Satoshi’s Coins",
+      "summary": "Cory Klippsten, founder and CEO of Swan, warns that sorting bitcoin into old and new addresses would make it easier to argue, 10 years from now, that Satoshi’s unmoved coins are lost and can be used. From Unchained, the no-hype resource for all things crypto.",
+      "source": "Unchained",
+      "url": "https://unchainedcrypto.com/how-two-bitcoin-address-types-could-revive-the-fight-over-satoshis-coins/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/31e65e3ecb36cc2ff20f2bde97d84633c364853db11f6bb98cfa88ce0ad1da17/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funchained_510%2F11d159abcb6fcffa3dbab34470c7c524.png",
+      "published_at": "2026-12-25T00:15:00Z"
+    },
+    {
+      "id": "0ef05098-66a4-3d03-b0e3-474428aac749",
+      "asset": "ETH",
+      "asset_name": "Ethereum",
+      "title": "Bitmine Immersion Technologies (BMNR) Stock May Be A Bargain Following Pay Package News",
+      "summary": "Bitmine Immersion Technologies has seen its share price fall sharply over the past several years, and the question now is whether the current US$13.70 level lines up with what its balance sheet is actually worth. With that kind of history in the rear-view mirror, investors are increasingly asking how much book value really supports each share. Over the past 5 years the stock has declined 77.1%, which puts the spotlight firmly on whether the price you see today is still grounded in the...",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bitmine-immersion-technologies-bmnr-stock-001241985.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/c944265abf120b56c5f12125d4f0fcf3cb6f1dfb7c39e5b715e5e9b46835e6f3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff9563a7ba9d7550a7453b52641b98e31.jpg",
+      "published_at": "2026-12-25T00:12:41Z"
+    },
+    {
+      "id": "d3eccbb7-7954-3643-8af7-2c132d9cf107",
+      "asset": "GOLD",
+      "asset_name": "Gold",
+      "title": "A 62-Year-Old Retiree Lost $80,565 on $500,000 in Stocks and Bonds in 2022. The Same Retiree With 10% in Gold Lost $7,670 Less, and His Gold Has Nearly Doubled Since",
+      "summary": "2022 was the year stocks and bonds fell together. A 62-year-old's $500,000 60/40 mix lost $80,565; with 10% in gold it lost $7,670 less, and the gold has nearly doubled since.",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/personal-finance/2026/12/24/a-62-year-old-retiree-lost-80565-on-500000-in-stocks-and-bonds-in-2022-the-same-retiree-with-10-in-gold-lost-7670-less-and-his-gold-has-nearly-doubled-since/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/e32ab4daee748f869ce59a6be4e22732ef0ee2527035d66c7e184016e241e432/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F5fcce6f9f8c72b1f198c46ce1b807494.jpg",
+      "published_at": "2026-12-24T23:53:00Z"
+    },
+    {
+      "id": "bd23e0dd-7b4a-3548-a1f0-719e52c2167c",
+      "asset": "SPY",
+      "asset_name": "S&P 500 ETF",
+      "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+      "summary": "President Donald Trump told NBC News on Thursday that he does not plan to veto the sweeping export-control legislation.",
+      "source": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/89066ee4b6f64581cfb8356899d4bb1572dde67f7ab11514290f137ff6fa94ec/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F5df8469eecd551733789f5e19f1f356e.jpg",
+      "published_at": "2026-12-24T23:48:01Z"
+    },
+    {
+      "id": "0dac3d6c-0d4d-39e2-bcb9-32bad9fe00ae",
+      "asset": "MSFT",
+      "asset_name": "Microsoft",
+      "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+      "summary": "“I think chip stocks are way oversold relative to our view of where fundamentals and the AI buildout is going to be,” Ives said in an appearance on CNBC.",
+      "source": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/fd040af3b0b839b6ab7b527f012fe2b63ca77475374db5db4bfabb308af2502a/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F3bef94b30b934104e1bd43f707435a9a.jpg",
+      "published_at": "2026-12-24T23:27:17Z"
+    },
+    {
+      "id": "cf55cb93-e446-324a-9ce1-7bed3abc5045",
+      "asset": "BTC",
+      "asset_name": "Bitcoin",
+      "title": "Analyst spots bullish Bitcoin signal after 2 months",
+      "summary": "Bitcoin has turned up for the first time in two months, but a brutal 2026 and weaker bank targets make 2027 hard to call.",
+      "source": "TheStreet",
+      "url": "https://www.thestreet.com/crypto/markets/analyst-spots-bullish-bitcoin-signal-after-2-months",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/b1cacda226e8fd4597ac6eb1c959d7846f897123cdee38d136a5ce5aa72c2075/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F8e5d3a7bcb4bd70070ca5ef0c6c946a4.jpg",
+      "published_at": "2026-12-24T23:00:00Z"
+    },
+    {
+      "id": "978caad2-5a42-3213-bf8f-cd8a284d7c94",
+      "asset": "BTC",
+      "asset_name": "Bitcoin",
+      "title": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto",
+      "summary": "Easing trade tensions and renewed investor confidence helped lift cryptocurrencies, although questions remain about whether the recovery can carry into 2027.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-as-wall-street-s-holiday-optimism-spills-into-crypto/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/fb7cf481285d07632d022cc0adf767ff80b8843b03ee0be453586af0a4f90b72/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fb29338ffd3a4852588dead228d3429e7.jpg",
+      "published_at": "2026-12-24T22:41:22Z"
+    },
+    {
+      "id": "8f118c44-e579-3c50-9a8c-f84a16f8bd1d",
+      "asset": "ETH",
+      "asset_name": "Ethereum",
+      "title": "How Ethereum Control Will Impact Bitmine Immersion Technologies (BMNR) Investors",
+      "summary": "Bitmine Immersion Technologies disclosed that it now controls 5% of all Ethereum after a 17 month buying program and has helped launch the Post Quantum Institutional Alliance with partners such as BNY, Coinbase, Anchorage Digital, BitGo, Fireblocks and Kraken to prepare institutional Ethereum custody for post quantum security. This combination of a very large Ethereum position and a coordinating role in quantum resistant validator readiness gives Bitmine Immersion Technologies unusual...",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/ethereum-control-impact-bitmine-immersion-221038677.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/c944265abf120b56c5f12125d4f0fcf3cb6f1dfb7c39e5b715e5e9b46835e6f3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff9563a7ba9d7550a7453b52641b98e31.jpg",
+      "published_at": "2026-12-24T22:10:38Z"
+    },
+    {
+      "id": "414cb033-a8ea-39ae-85d5-6394ee119492",
+      "asset": "MSFT",
+      "asset_name": "Microsoft",
+      "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+      "summary": "Anthropic's remarkable run on Wall Street continued Thursday, with shares reaching fresh highs as investors weighed the company's rapid rise and extraordinary valuation.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/a92a2529e2cd382a1f61125f9211f6835aca523af05095fac9f3397f9b3fa27f/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F84a35c4e8e3229316cc7c73b1553bdf6.jpg",
+      "published_at": "2026-12-24T22:08:42Z"
+    },
+    {
+      "id": "755d6761-5e84-39f7-88e8-7b5ffa4f2143",
+      "asset": "AAPL",
+      "asset_name": "Apple",
+      "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
+      "summary": "Apple has enjoyed a fantastic year.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/cbd9bd69ead7f05bbd1a2c7339be3e31219c9821d5d2b11c437dbc64854af6a2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Ffd8626a8b67fb3f1e192f00fbc18e349.jpg",
+      "published_at": "2026-12-24T21:57:02Z"
+    },
+    {
+      "id": "ab064d96-c538-37ea-9511-0a713add5e6c",
+      "asset": "MSFT",
+      "asset_name": "Microsoft",
+      "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
+      "summary": "Are you putting too many eggs in the tech stock basket without realizing it?",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/24/big-tech-is-dragging-the-market-lower-heres-why-that-matters-for-your-etf-portfolio/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/5a3d01d555a94e125961c657470a4285923be3ed443080cd90cf2902d9b6ea40/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F666c70201982d30dcc9bbf14d20d4a67.png_up.jpg",
+      "published_at": "2026-12-24T21:57:02Z"
+    },
+    {
+      "id": "9ca474cd-a57e-3f99-9bfc-6715a634f51c",
+      "asset": "GOLD",
+      "asset_name": "Gold",
+      "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
+      "summary": "Wall Street kept climbing as easing U.S.-China trade tensions and renewed optimism over artificial intelligence lifted major indexes during a shortened Christmas Eve session.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/749662f5cded678ada4edb3aa89c30d4658a6a2acc10a0dd4b299d99ac63e1a8/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F8cc69bdf4a1cfc4d0db165f03dc1e239.jpg",
+      "published_at": "2026-12-24T21:57:02Z"
+    },
+    {
+      "id": "1073346d-93fe-3759-b58d-0078ad036267",
+      "asset": "TSLA",
+      "asset_name": "Tesla",
+      "title": "Musk Thinks Cybercab Could Hit “200 Miles per Gallon Equivalent.” That Widens Tesla’s Robotaxi Cost Edge",
+      "summary": "Key TakeawaysTesla’s Cybercab has an EPA rating of 176 MPGe, about 20% better than the Lucid Air Pure, and Elon Musk says 200 MPGe might be possible. At 200 MPGe, Cybercab’s electricity cost would drop by about a third of a cent a mile, to about 2.",
+      "source": "TIKR",
+      "url": "https://www.tikr.com/blog/musk-thinks-cybercab-could-hit-200-miles-per-gallon-equivalent-that-widens-teslas-robotaxi-cost-edge?ref=yahoofinance&tlnk=yf-261224-vg39hqmv",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/b8164068368ecdb572edf828a5dad97f70691e8919ecc959509718022083bf1f/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fdea9b883972d2560182260a79792f0c8",
+      "published_at": "2026-12-24T21:45:20Z"
+    },
+    {
+      "id": "9fb3029b-dd8f-3939-9b5b-28334dc3728e",
+      "asset": "MSFT",
+      "asset_name": "Microsoft",
+      "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today",
+      "summary": "In the closing of the recent trading day, Microsoft (MSFT) stood at $466.63, denoting a +1.4% move from the preceding trading day.",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-msft-outpaced-stock-214503598.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/d4482de2800459fa1275189700f20c1d150c0de4c200f6f5aeb08ad3df49e427/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F023168c7ea091c342492be3899b280af.jpg_up.jpg",
+      "published_at": "2026-12-24T21:45:03Z"
+    },
+    {
+      "id": "3dcbc270-fa43-33eb-a2c1-f223df23ec72",
+      "asset": "OIL",
+      "asset_name": "WTI Crude",
+      "title": "Investors feel holiday cheer, but how long will the good times last?",
+      "summary": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/6b6047c5d201e3e6719e1999856f3d8374dccac9561bc38defbf5e3ddd8e2999/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbs_news_897%2Fe5c6b58909e0df5a3302082e10d31d08.jpg",
+      "published_at": "2026-12-24T21:39:35Z"
+    },
+    {
+      "id": "8f3d0e6e-54c1-35e8-b9e4-6d57f62c9279",
+      "asset": "TSLA",
+      "asset_name": "Tesla",
+      "title": "Musk: “200 Miles per Gallon Equivalent Might Be Possible” for Cybercab. So Where Does That Leave Lucid?",
+      "summary": "Key TakeawaysTesla’s first customer Cybercab has an EPA combined rating of 176 MPGe, and Elon Musk says 200 “might be possible. ”That beats the Lucid Air Pure’s 146 MPGe by more than 20%, which takes away the efficiency lead Lucid has used to sell the Air.",
+      "source": "TIKR",
+      "url": "https://www.tikr.com/blog/musk-200-miles-per-gallon-equivalent-might-be-possible-for-cybercab-so-where-does-that-leave-lucid?ref=yahoofinance&tlnk=yf-261224-gqv2h28m",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/83827aec227adab73b778b8126b3f93916d56c9e0f226e1184ca0d2e8f023223/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fb932e43a9c65eb92eec9ee1687d479fa",
+      "published_at": "2026-12-24T21:34:34Z"
+    },
+    {
+      "id": "7102803e-9ae7-3b22-a1b0-a576158dd245",
+      "asset": "AAPL",
+      "asset_name": "Apple",
+      "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
+      "summary": "iPhones got more expensive this year, and I think Apple's new leasing program could be the quiet reason longtime owners keep upgrading anyway.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/4132df60cee92a24120525cc13fbda0a516781bf91d8719e54a05fde8bbf1ed9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F94313190789de250ee8a611dcc520f26.jpg",
+      "published_at": "2026-12-24T21:20:02Z"
+    },
+    {
+      "id": "4e7b1454-7227-394b-b22c-39380243c83b",
+      "asset": "AAPL",
+      "asset_name": "Apple",
+      "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+      "summary": "All the leading players work with this powerhouse tech stock.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/0c73bfd151e8cb965226c4e0642129d382dab24a61100671ff64a9e6d3c52139/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F7c148d4e439de7b3813a5b993dd239c1.jpg",
+      "published_at": "2026-12-24T21:20:02Z"
+    },
+    {
+      "id": "1196b4d6-33b0-3b88-9b2e-3b6269a4556e",
+      "asset": "AAPL",
+      "asset_name": "Apple",
+      "title": "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
+      "summary": "Apple (NasdaqGS:AAPL) has reclaimed the title of world's most valuable company, according to market data referenced on 24 Dec 2026. Analysts now project Apple could reach a market valuation of US$6t by August 2025, subject to market pricing at that time. Commentary around the projection cites continued demand for Apple hardware and services alongside a relatively conservative spend on AI initiatives. Apple regaining the top valuation slot and the US$6t projection only capture part of this...",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/does-apple-aapl-regaining-top-211023150.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/a8115d13caf915defe9aceb9fcc43181bf54df3a1ef00f7b21aa421688b07de9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe310d00bc0394cb83a4f9bd140ba5422.jpg",
+      "published_at": "2026-12-24T21:10:23Z"
+    },
     {
       "id": "7d4fa80f-3058-30f1-aae9-19f04f45bc6f",
       "asset": "AAPL",
@@ -59,50 +268,6 @@
       "published_at": "2026-12-24T20:00:00Z"
     },
     {
-      "id": "d8d16065-8ba2-3631-910a-57a9722867be",
-      "asset": "BTC",
-      "asset_name": "Bitcoin",
-      "title": "Inside Russia’s $480 Million Dark Web Bitcoin Economy",
-      "summary": "An exclusive investigation reveals how Russia’s dark web moved $480 million in Bitcoin despite Western crackdowns and the shutdown of Hydra.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/russia-dark-web-bitcoin-480-million-investigation/?utm_source=yahoo&utm_medium=syndication",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/a12f1012194cf719e382a8e98c91c00cc513d5a2a4fcb2dbbc0ddd19a0ab0e1f/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F210f7f1c09b21a80965730aea317f0ee.png",
-      "published_at": "2026-12-24T19:39:09Z"
-    },
-    {
-      "id": "3dcbc270-fa43-33eb-a2c1-f223df23ec72",
-      "asset": "OIL",
-      "asset_name": "WTI Crude",
-      "title": "Investors feel holiday cheer, but how long will the good times last?",
-      "summary": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/6b6047c5d201e3e6719e1999856f3d8374dccac9561bc38defbf5e3ddd8e2999/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbs_news_897%2Fe5c6b58909e0df5a3302082e10d31d08.jpg",
-      "published_at": "2026-12-24T19:20:07Z"
-    },
-    {
-      "id": "4a68d088-79de-3f39-a305-88e0260e75ad",
-      "asset": "BTC",
-      "asset_name": "Bitcoin",
-      "title": "Bitcoin Whales Resume Buying as Price Battles for $50,000, While ETF Demand Lags",
-      "summary": "Large Bitcoin (CRYPTO: $BTC) holders are accumulating again as the cryptocurrency tries to reclaim $50,000, but ins...",
-      "source": "CryptoProwl",
-      "url": "https://www.cryptoprowl.com/releases/bitcoin-whales-resume-buying-as-price-battles-for-50000-while-etf-demand-lags-8538",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/4d0fed8d845550e12ef1c37b5dc95f289c3cbe6da4662730ff47605eda7e1861/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcryptoprowl_304%2F713f04aa19e840b48a2ffb59ece408c4.jpg_up.jpg",
-      "published_at": "2026-12-24T19:20:00Z"
-    },
-    {
-      "id": "5f58f4af-595f-3eca-b938-cf9c92c7adaa",
-      "asset": "BTC",
-      "asset_name": "Bitcoin",
-      "title": "Every $1,000 Bitcoin Move Now Shifts Strategy's Holdings by $855 Million",
-      "summary": "Strategy gained 5.60% Thursday as bitcoin rebounded above $49,000 before the holiday.",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/every-1-000-bitcoin-move-191731522.html",
-      "thumbnail": "",
-      "published_at": "2026-12-24T19:17:31Z"
-    },
-    {
       "id": "05bdafe7-3f80-3fb1-ad71-c7d6341f7527",
       "asset": "GOLD",
       "asset_name": "Gold",
@@ -145,171 +310,6 @@
       "url": "https://www.tikr.com/blog/crescent-energy-or-enterprise-products-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261224-rr7wfqc4",
       "thumbnail": "https://s.yimg.com/lo/mysterio/api/eeb32efbe2c3ea5bfe71b4f19d325ffeee57f68deb8efa7e57ca396842627a6d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F5b1c881a667ac4ab455e330b5a53607e",
       "published_at": "2026-12-24T18:37:08Z"
-    },
-    {
-      "id": "2ce0828a-c2e6-48f8-aba2-32904542e40a",
-      "asset": "NVDA",
-      "asset_name": "Nvidia",
-      "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
-      "summary": "Constellation Research founder and principal analyst R \"Ray\" Wang sits down with Yahoo Finance Executive Editor Brian Sozzi to look ahead to 2027 and whether Nvidia (NVDA) will maintain its growth narrative in the new year despite the recent scandals surrounding CEO Jensen Huang.",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/6c32972011e469f8fa3fb4bc9d049778fbbbf8cd49688d0cd5b4d63822aff6de/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1798137312798_0216.jpg_5318da5878d8dfa9c2547fd4ff2d820a463de83d0e35127a895adc743833cad0.jpg",
-      "published_at": "2026-12-24T18:35:40Z"
-    },
-    {
-      "id": "12fd6c31-5dbb-4866-9ae9-61c8c30f9a25",
-      "asset": "NVDA",
-      "asset_name": "Nvidia",
-      "title": "Trump says he'll sign sweeping AI chips export bill: Report",
-      "summary": "Trump signaled that he'll sign the sweeping AI chips export bill.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/284e9423c8827068ce604e80e28f17b28c6ac805d92a8773a47d9aef5dc1c58f/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F30f4f38c-4fce-493a-a36b-66f733a747b2",
-      "published_at": "2026-12-24T18:33:42Z"
-    },
-    {
-      "id": "d72d3de1-598e-360a-931d-1d01036466e5",
-      "asset": "AAPL",
-      "asset_name": "Apple",
-      "title": "MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks?",
-      "summary": "With the rare earth rally losing momentum, is it time to buy, hold, or sell MP Materials stock?",
-      "source": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-mp-buy-hold-183200461.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/ec15b77d1170840c695f6c016982ef81c276832933bc92e33497715c1198f79b/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fa183ec7bbd41af7e91bda1f8b130158d.jpg_up.jpg",
-      "published_at": "2026-12-24T18:32:00Z"
-    },
-    {
-      "id": "ba325221-3ef6-42e8-a9ce-faafbbfb1dea",
-      "asset": "NVDA",
-      "asset_name": "Nvidia",
-      "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
-      "summary": "President Trump told NBC News that he plans to sign a bill tightening export controls on advanced AI chips. \n\nGeorge Seay, Annandale Capital founder and chairman, joins Yahoo Finance Executive Editor Brian Sozzi to discuss how limits on chip shipments to China are bullish for the market and for tech stocks, even if they hurt near-term revenue and profits and could expose more Nvidia-style problems (NVDA).",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/588fb187ee3f8965d1aa1679dbb2bdef24c97e34d7125ff2a141f41ce997cd87/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Faeb5f313-e881-4537-9e2d-8b232ae0d998_9413.jpeg",
-      "published_at": "2026-12-24T18:29:18Z"
-    },
-    {
-      "id": "c6bc5aed-9fa1-3d0d-bb1c-89f93a16c6eb",
-      "asset": "OIL",
-      "asset_name": "WTI Crude",
-      "title": "How major US stock indexes fared Thursday 12/24/2026",
-      "summary": "stock market rose to the finish of a second straight winning week.7% Thursday in an abbreviated day of trading and is back within 5% of its all-time high.",
-      "source": "Associated Press",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html",
-      "thumbnail": "",
-      "published_at": "2026-12-24T18:26:48Z"
-    },
-    {
-      "id": "0ef28540-9360-4616-943a-e80d811f41ea",
-      "asset": "AAPL",
-      "asset_name": "Apple",
-      "title": "Apple reclaims title as most valuable company, re-approaches $5T",
-      "summary": "Apple (AAPL) is back at the top as the most valuable company in the world, as its market cap nears $5 trillion.\n\nYahoo Finance Executive Editor Brian Sozzi assesses the tech giant's latest stock moves and performance.",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/10004f8e1165c140d5040e4ce8ba844dcd572fca946239438397c5c0c44e37d1/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F0c66a8ed-8847-405f-8794-824ad64385a0_e27a04eeea060c87c57327235cef1e8fae67fd9cc5163afea1a15bba70192f10.jpg",
-      "published_at": "2026-12-24T18:24:43Z"
-    },
-    {
-      "id": "267fefc6-2986-3275-8361-0de7052255c4",
-      "asset": "OIL",
-      "asset_name": "WTI Crude",
-      "title": "Update: US Equity Indexes End Higher as China Trade Truce Extension Fuels Christmas Rally",
-      "summary": "(Updates with the latest financial information and oil prices, world markets update, and corporate s",
-      "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-181839156.html",
-      "thumbnail": "",
-      "published_at": "2026-12-24T18:18:39Z"
-    },
-    {
-      "id": "3a230dff-76fc-323a-83ab-9f69db644c08",
-      "asset": "ETH",
-      "asset_name": "Ethereum",
-      "title": "Does Owning XRP Give Investors Any Exposure to Ripple’s Business Success?",
-      "summary": "Ripple just won a federal bank charter, signed up BNY, and watched its stablecoin soar, yet its famous token has sunk more than half this year. Who actually collects the rewards when Ripple wins?",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/24/does-owning-xrp-give-investors-any-exposure-to-ripples-business-success/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/3f794469e513cb6317cdc1866271177ffa029e1d8f216e7c9189a72a03899580/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F9d2093e15000bfc60556a0a5e5fffc12.jpg",
-      "published_at": "2026-12-24T18:11:13Z"
-    },
-    {
-      "id": "fc8339fd-c391-39d1-ad99-351505e521ca",
-      "asset": "GOLD",
-      "asset_name": "Gold",
-      "title": "S&P/TSX Composite Index Extends Gains to Two-Week High As Healthcare Stocks Rise",
-      "summary": "The S&P/TSX Composite Index maintained its upward momentum in holiday-shortened trade on Thursday, a",
-      "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-tsx-composite-index-extends-181051618.html",
-      "thumbnail": "",
-      "published_at": "2026-12-24T18:10:51Z"
-    },
-    {
-      "id": "e5bb80ed-e01a-3b29-b87e-caa21ad28160",
-      "asset": "OIL",
-      "asset_name": "WTI Crude",
-      "title": "Newell Brands or Chevron: The One Dividend Stock I’d Hold for the Next 20 Years",
-      "summary": "Key TakeawaysNewell Brands yields 5. 2% and Chevron 3.",
-      "source": "TIKR",
-      "url": "https://www.tikr.com/blog/newell-brands-or-chevron-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261224-24jph2wv",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/7c6ca70b8ccc02f7644b56d6f384520ed7dbbf32dcf59117b412d51732b8d538/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Ff010eb261ffaecfb7f5916d9ecd4f9e6",
-      "published_at": "2026-12-24T18:07:09Z"
-    },
-    {
-      "id": "7f712bfc-1854-377f-8545-8f92c9d1ae1b",
-      "asset": "OIL",
-      "asset_name": "WTI Crude",
-      "title": "US Equity Indexes End Higher After US Trade Truce With China",
-      "summary": "US equity indexes ended higher Thursday after President Trump said the US plans to \"avoid further es",
-      "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-180224947.html",
-      "thumbnail": "",
-      "published_at": "2026-12-24T18:02:24Z"
-    },
-    {
-      "id": "de69d906-cef9-3eb5-9ec3-1b67d7736e3c",
-      "asset": "TSLA",
-      "asset_name": "Tesla",
-      "title": "‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
-      "summary": "Tesla and SpaceX walked away from the table once over valuation, yet one prominent bull now says a richer premium could pull them back. Why are traders betting on a second round, and what could go wrong for shareholders?",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/24/we-could-see-deal-talks-resume-after-the-new-year-says-the-future-funds-gary-black-of-a-spacex-merger-tesla-is-up-9-in-a-week/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/bfed39dfda39305194b06dbf5cc8db06f62201e5f1eefea15abd340d057b22e6/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F37b1403ed1d83b62520c840c347014fd.jpg",
-      "published_at": "2026-12-24T17:55:46Z"
-    },
-    {
-      "id": "8e63ccd8-0196-32ab-9883-9f51e2f263f5",
-      "asset": "GOLD",
-      "asset_name": "Gold",
-      "title": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
-      "summary": "On Dec. 24, 2026, stocks extend gains as the broader market pushes higher before the holiday break.",
-      "source": "Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/134f0fdfff598bf88cd26e296ea09de1c781a28716260fc513a4512aef7e39f3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F6b031efe988908b3015e83ae3dc1ba3a.jpg",
-      "published_at": "2026-12-24T17:40:05Z"
-    },
-    {
-      "id": "43fdfbbe-5281-3236-b83a-450d78f16341",
-      "asset": "AAPL",
-      "asset_name": "Apple",
-      "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-      "summary": "Google's custom chips are becoming a business in their own right.",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html",
-      "thumbnail": "",
-      "published_at": "2026-12-24T17:38:44Z"
-    },
-    {
-      "id": "173bd477-44ff-3d8b-81bd-1450814c29cb",
-      "asset": "TSLA",
-      "asset_name": "Tesla",
-      "title": "Tesla Delivers First $29,990 Cybercab to Private Customer",
-      "summary": "Elon Musk's robotaxi ambitions move forward despite an ongoing federal safety investigation.",
-      "source": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-29-990-173834283.html",
-      "thumbnail": "",
-      "published_at": "2026-12-24T17:38:34Z"
     }
   ]
 }
