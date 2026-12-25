@@ -1,8 +1,151 @@
 {
-  "last_updated": "2026-12-25 00:33 UTC",
+  "last_updated": "2026-12-25 07:21 UTC",
   "source": "Yahoo Finance via yfinance",
   "total": 28,
   "news": [
+    {
+      "id": "019e7d89-8966-313c-9507-9d94fb4ce430",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+      "summary": "If the investor is right about artificial intelligence, who's going to fuel the chipmaker's growth?",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/fb29afdb697ab01f106a6f870c6ee27b273a900e8eadfbdb170cc18968a4ef95/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F99aca307308ea4e43dcafa242e1c8a1e.png",
+      "published_at": "2026-12-25T06:31:02Z"
+    },
+    {
+      "id": "6c654c56-c2f4-32a9-9bb5-f5a43838dfa3",
+      "asset": "GOLD",
+      "asset_name": "Gold",
+      "title": "Gold Price Rebound Could Be A Game Changer For Newmont (NEM)",
+      "summary": "Newmont gained a lift as gold prices moved back above $3,600 an ounce after four consecutive down sessions had pressured the metal. The move in bullion highlights how closely Newmont's operating fortunes remain tied to gold pricing even as cost and margin questions linger. We will now look at how this gold price rebound could influence Newmont's broader investment narrative and risk reward balance. Scan beyond Newmont and see how other producers are reacting to this gold move with our...",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-rebound-could-game-051140571.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/cc4a5568bb81c8c9edf26b903862686869a74ea1980dd0995e81ebcac91127e2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F3c92873a0cb2d291be8fc4410fccde43.jpg",
+      "published_at": "2026-12-25T05:11:40Z"
+    },
+    {
+      "id": "b551fcc2-4db8-3da8-9c7c-8465aafc6638",
+      "asset": "BTC",
+      "asset_name": "Bitcoin",
+      "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
+      "summary": "Some Wall Street analysts view the recent crypto sell-off as a buying opportunity.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/24/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-year-according-to-td-cowen/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/7b94358d012f9e8fd14974ae9098196b9a2fca17e23b548a5895be165991b876/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fa3f1ec4c6a52b589746ec9823da7daa5.jpg",
+      "published_at": "2026-12-25T04:50:01Z"
+    },
+    {
+      "id": "9706f0af-3b6a-39f8-af86-305114fcab0e",
+      "asset": "MSFT",
+      "asset_name": "Microsoft",
+      "title": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
+      "summary": "President Donald Trump signed a presidential memorandum on Thursday directing his administration to identify measures that could discourage or prohibit white-collar job offshoring by federal contractors and subcontractors. The directive calls for an assessment of the economic impact of overseas outsourcing, including potential losses in U.S. employment and wages. It also seeks to identify presidential authorities that could be used to restrict the practice. Kroger’s Overseas Expansion Puts Corpo",
+      "source": "Benzinga",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-moves-curb-white-collar-044240702.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/d13b54b90a340855f0d11760a8211b2be372a0f5b063c5bafa92207833b51151/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBenzinga%2Fadce7fc751b62be4222559c94ea0c35c.jpg",
+      "published_at": "2026-12-25T04:42:40Z"
+    },
+    {
+      "id": "acf0c834-0777-3858-9ea9-df86d58e8cdf",
+      "asset": "OIL",
+      "asset_name": "WTI Crude",
+      "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
+      "summary": "BANGKOK (AP) — Shares fell Friday in quiet Christmas trading in Tokyo and Shanghai after U. stocks finished a second straight winning week.",
+      "source": "Associated Press",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/shares-fall-japan-china-us-043403951.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/102c58909427fa4d38bd124f03c42214a9a448c0340e1562299aed2fc7de6915/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F8f4af98c80b011960caf1344102b0e2e.jpg",
+      "published_at": "2026-12-25T04:34:03Z"
+    },
+    {
+      "id": "f9c35b8d-1977-3263-9078-9947fd45f9bb",
+      "asset": "BTC",
+      "asset_name": "Bitcoin",
+      "title": "What Happens to Bitcoin After a Long Dollar Index Streak Ends?",
+      "summary": "The dollar index ended its eight-week streak. Bitcoin rallied after one of three earlier streaks and fell after the other two.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/dollar-index-streak-ends-bitcoin-history/?utm_source=yahoo&utm_medium=syndication",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/52614a085692bc5197f57986ec50f6b5ca6a32fe7bbf0f85b78bca8dc30244ad/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F3770005a41bcab9f9ba67a377cad2a45.png",
+      "published_at": "2026-12-25T04:24:13Z"
+    },
+    {
+      "id": "3608148a-4bc3-3111-bfec-8a9882a2c3b5",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
+      "summary": "Investing.com-- Softbank Group has put plans to publicly list its AI data center unit SB Energy on hold, Bloomberg reported on Friday, amid increasing questions over the financing of more AI infrastructure construction in the United States.",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/technology/ai/articles/softbank-puts-ai-data-center-042205341.html",
+      "thumbnail": "",
+      "published_at": "2026-12-25T04:22:05Z"
+    },
+    {
+      "id": "552d8ff2-99fd-3884-bc9d-566e3a855484",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF?",
+      "summary": "Bonds look like the better income choice today, but the math changes over a longer holding period.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/24/treasuries-pay-5-and-schd-yields-2-98-why-own-the-dividend-etf/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/e43e85b988ea2a25f21615abccf91c558b737a7b1841136cda06e7180544ea27/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F4ab5931182ddb113974df858eb984915.jpg",
+      "published_at": "2026-12-25T04:20:02Z"
+    },
+    {
+      "id": "d1e09569-b134-39c3-aa98-ef21c4adcb08",
+      "asset": "TSLA",
+      "asset_name": "Tesla",
+      "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
+      "summary": "Tesla is in sight of a record year for electric vehicle deliveries, even as it focuses on ramping its robotaxi rollout, including Cybercab.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/7950964c7ca10131a110a5c95598ec11f7a5730bf4947b6ff644ed6eb3166636/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F1cf4fb49de8ebc1f9aa1745faf962674.png",
+      "published_at": "2026-12-25T03:05:01Z"
+    },
+    {
+      "id": "129dd302-9f4c-353b-9e39-be79524d3cd0",
+      "asset": "TSLA",
+      "asset_name": "Tesla",
+      "title": "Uber founder sends Elon Musk a rare message",
+      "summary": "Travis Kalanick built the world’s biggest ride-hailing app. Now he says Tesla’s Cybercab is his daily ride, and he wants to own one.",
+      "source": "TheStreet",
+      "url": "https://www.thestreet.com/automotive/uber-founder-sends-elon-musk-message-tesla-cybercab",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/4655023891a72a7b67416d3aaf80a164a1c1e783a974fb60c4274f8e4b4ac86c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F6fc65d795141b366680cdc8a99a61941.jpg",
+      "published_at": "2026-12-25T02:37:00Z"
+    },
+    {
+      "id": "e3d4b754-cebf-3e19-a7f0-c603c1a5b088",
+      "asset": "OIL",
+      "asset_name": "WTI Crude",
+      "title": "How AI Compute Could Become a Commodity That Companies Hedge Like Oil or Rice",
+      "summary": "Head of Franklin Crypto Chris Perkins says AI runs on a commodity called compute. He tells Zero Knowledge Group founder Austin Campbell why he expects companies to hedge it like oil, with liquidity starting in 2027. From Unchained, the no-hype resource for all things crypto.",
+      "source": "Unchained",
+      "url": "https://unchainedcrypto.com/how-ai-compute-could-become-a-commodity-that-companies-hedge-like-oil-or-rice/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/71a7e2cf4b3940b9c8db1fc1e7ce7d79eb3dd67cb9b0ddf7514aaa39b95de4a3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funchained_510%2F39764a438f7d8486c23de1d462e632a8.png",
+      "published_at": "2026-12-25T02:15:00Z"
+    },
+    {
+      "id": "5b67b785-ae1b-3457-ad96-c6cdeb5651d8",
+      "asset": "TSLA",
+      "asset_name": "Tesla",
+      "title": "Tesla Plans Thousands of New Jobs in Germany’s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
+      "summary": "Quick Read Tesla plans to hire thousands of additional workers at its Giga Berlin factory as it expands production capacity for its Cybercab robotaxi, according to plant manager André Thierig. The company expects construction preparations to begin in early 2027,...",
+      "source": "Benzinga",
+      "url": "https://finance.yahoo.com/technology/articles/tesla-plans-thousands-jobs-germany-013004664.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/1eae39247470889e0347fc0e470982a83de40d033bee58cfe3e4bfca0404ce4d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2Ff66c46e157f60499a63c0efe205ced10.jpg",
+      "published_at": "2026-12-25T01:30:04Z"
+    },
+    {
+      "id": "e7ab0e71-cce3-3163-92cc-e3f1dd3d3be9",
+      "asset": "BTC",
+      "asset_name": "Bitcoin",
+      "title": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox",
+      "summary": "Satoshi Nakamoto could trigger a Bitcoin crash without selling a single coin. Protecting a $52 billion fortune from quantum threats could be enough.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/?utm_source=yahoo&utm_medium=syndication",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/423dc58340a4b1460d9c02cbfedbeb616b975167c1550b2c9d357dadf2026f9a/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2Fe4c5404d8b76da99a0c612cebca935bf.jpg",
+      "published_at": "2026-12-25T00:30:53Z"
+    },
     {
       "id": "0edcd801-cc22-3de8-9e56-c9a83b5599cd",
       "asset": "BTC",
@@ -71,8 +214,8 @@
     },
     {
       "id": "978caad2-5a42-3213-bf8f-cd8a284d7c94",
-      "asset": "BTC",
-      "asset_name": "Bitcoin",
+      "asset": "ETH",
+      "asset_name": "Ethereum",
       "title": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto",
       "summary": "Easing trade tensions and renewed investor confidence helped lift cryptocurrencies, although questions remain about whether the recovery can carry into 2027.",
       "source": "Motley Fool",
@@ -167,149 +310,6 @@
       "url": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/",
       "thumbnail": "https://s.yimg.com/lo/mysterio/api/6b6047c5d201e3e6719e1999856f3d8374dccac9561bc38defbf5e3ddd8e2999/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbs_news_897%2Fe5c6b58909e0df5a3302082e10d31d08.jpg",
       "published_at": "2026-12-24T21:39:35Z"
-    },
-    {
-      "id": "8f3d0e6e-54c1-35e8-b9e4-6d57f62c9279",
-      "asset": "TSLA",
-      "asset_name": "Tesla",
-      "title": "Musk: “200 Miles per Gallon Equivalent Might Be Possible” for Cybercab. So Where Does That Leave Lucid?",
-      "summary": "Key TakeawaysTesla’s first customer Cybercab has an EPA combined rating of 176 MPGe, and Elon Musk says 200 “might be possible. ”That beats the Lucid Air Pure’s 146 MPGe by more than 20%, which takes away the efficiency lead Lucid has used to sell the Air.",
-      "source": "TIKR",
-      "url": "https://www.tikr.com/blog/musk-200-miles-per-gallon-equivalent-might-be-possible-for-cybercab-so-where-does-that-leave-lucid?ref=yahoofinance&tlnk=yf-261224-gqv2h28m",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/83827aec227adab73b778b8126b3f93916d56c9e0f226e1184ca0d2e8f023223/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fb932e43a9c65eb92eec9ee1687d479fa",
-      "published_at": "2026-12-24T21:34:34Z"
-    },
-    {
-      "id": "7102803e-9ae7-3b22-a1b0-a576158dd245",
-      "asset": "AAPL",
-      "asset_name": "Apple",
-      "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
-      "summary": "iPhones got more expensive this year, and I think Apple's new leasing program could be the quiet reason longtime owners keep upgrading anyway.",
-      "source": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/4132df60cee92a24120525cc13fbda0a516781bf91d8719e54a05fde8bbf1ed9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F94313190789de250ee8a611dcc520f26.jpg",
-      "published_at": "2026-12-24T21:20:02Z"
-    },
-    {
-      "id": "4e7b1454-7227-394b-b22c-39380243c83b",
-      "asset": "AAPL",
-      "asset_name": "Apple",
-      "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
-      "summary": "All the leading players work with this powerhouse tech stock.",
-      "source": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/0c73bfd151e8cb965226c4e0642129d382dab24a61100671ff64a9e6d3c52139/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F7c148d4e439de7b3813a5b993dd239c1.jpg",
-      "published_at": "2026-12-24T21:20:02Z"
-    },
-    {
-      "id": "1196b4d6-33b0-3b88-9b2e-3b6269a4556e",
-      "asset": "AAPL",
-      "asset_name": "Apple",
-      "title": "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
-      "summary": "Apple (NasdaqGS:AAPL) has reclaimed the title of world's most valuable company, according to market data referenced on 24 Dec 2026. Analysts now project Apple could reach a market valuation of US$6t by August 2025, subject to market pricing at that time. Commentary around the projection cites continued demand for Apple hardware and services alongside a relatively conservative spend on AI initiatives. Apple regaining the top valuation slot and the US$6t projection only capture part of this...",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/does-apple-aapl-regaining-top-211023150.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/a8115d13caf915defe9aceb9fcc43181bf54df3a1ef00f7b21aa421688b07de9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe310d00bc0394cb83a4f9bd140ba5422.jpg",
-      "published_at": "2026-12-24T21:10:23Z"
-    },
-    {
-      "id": "7d4fa80f-3058-30f1-aae9-19f04f45bc6f",
-      "asset": "AAPL",
-      "asset_name": "Apple",
-      "title": "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
-      "summary": "Apple Inc. (AAPL) stock inched higher in Thursday’s pre-market trading as Yorkville Ives analyst Daniel Ives sees further growth from the company’s AI plans and iPhone business. The 5-star analyst reaffirmed his Outperform rating and $400 price target, implying nearly 17% upside from the December 23 closing price of $342.43. Ives calls Apple the “toll collector on the consumer AI highway.” He believes its large installed base and high-margin Services business give it an advantage as AI becomes p",
-      "source": "TipRanks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/e12c1e6a2025f48216d13a98fb5df08dd7047b4ea7865fc20d6ed16591cd87c0/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftipranks_452%2Fe2a3522a1fd5ef6a06d9142c83abe5a3.png_up.jpg",
-      "published_at": "2026-12-24T20:04:46Z"
-    },
-    {
-      "id": "7d797c01-8b05-321c-998b-0fc724a021c6",
-      "asset": "OIL",
-      "asset_name": "WTI Crude",
-      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-      "summary": "By Enes Tunagur LONDON, Dec 24 (Reuters) - Oil settled flat on Thursday after US President Donald Trump ruled out immediate military action against Iran, reducing concerns over further disruptions to",
-      "source": "Reuters",
-      "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/f59ed79998960e96885c3e7e47d7eba3503130ecca22341ac26a7c1b56d9fa8f/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F0176ff8ac700767f8d87419ec69227a8.jpg_up.jpg",
-      "published_at": "2026-12-24T20:00:58Z"
-    },
-    {
-      "id": "2fd1dc4e-dc65-37d5-a83c-5638427c0b69",
-      "asset": "OIL",
-      "asset_name": "WTI Crude",
-      "title": "BC-OILS",
-      "summary": "NEW YORK (AP) — Futures trading on the New York Mercantile Exchange Thursday:Open High Low Settle Chg.'s open int 1,850,120 up 0  HEATING OIL  42,000 gal, cents per gal  Est.",
-      "source": "Associated Press",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200016009.html",
-      "thumbnail": "",
-      "published_at": "2026-12-24T20:00:16Z"
-    },
-    {
-      "id": "c1d2c24c-ec90-3908-a797-4d77e30bedfc",
-      "asset": "GOLD",
-      "asset_name": "Gold",
-      "title": "BC-Gold-Silver",
-      "summary": "NEW YORK (AP) — Futures trading on the NY Merc Thursday:Open High Low Settle Chg.'s open int 369,279 up 0  SILVER  5,000 troy oz.",
-      "source": "Associated Press",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200013324.html",
-      "thumbnail": "",
-      "published_at": "2026-12-24T20:00:13Z"
-    },
-    {
-      "id": "d870c290-d96e-4f63-b251-d25bbba9fe05",
-      "asset": "BTC",
-      "asset_name": "Bitcoin",
-      "title": "The future is becoming bitcoin's biggest challenge",
-      "summary": "Scott Melker discusses seven of the biggest trends seen across the crypto space in 2026, including the NSA's warning about the future of quantum computing that rocked the crypto world overnight.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/future-becoming-bitcoins-biggest-challenge-200000781.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/a2f39761dadc96a31cb4e292d092947913ceef785c07b79dfca4103ef8d4c219/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1798127701147_5534.jpg_221565759f2d49bab52b8e3cc039d423fe7b8ac12c4a4f537bf82d601fcf0359.jpg",
-      "published_at": "2026-12-24T20:00:00Z"
-    },
-    {
-      "id": "05bdafe7-3f80-3fb1-ad71-c7d6341f7527",
-      "asset": "GOLD",
-      "asset_name": "Gold",
-      "title": "Gold Stocks Investors Are Screening As Newmont And Barrick Track Bullion Demand",
-      "summary": "Gold is back in the spotlight as governments lean on debt, central banks quietly add bullion, and big investment banks talk up multi year targets that pull attention away from high flying risk trades. Investors sense that safe havens and real assets might matter more again and few want to be late if the crowd moves. This article walks through three stocks exposed to that story and how this backdrop could affect them. The stocks covered next are only a small sample of what sits in the gold...",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-stocks-investors-screening-newmont-191320039.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/cc4a5568bb81c8c9edf26b903862686869a74ea1980dd0995e81ebcac91127e2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F3c92873a0cb2d291be8fc4410fccde43.jpg",
-      "published_at": "2026-12-24T19:13:20Z"
-    },
-    {
-      "id": "5b4d40ae-32d7-43c6-881c-d5b7819b3372",
-      "asset": "BTC",
-      "asset_name": "Bitcoin",
-      "title": "The $6 billion crypto heist heard around the world",
-      "summary": "Scott Melker discusses seven of the biggest trends seen across the crypto space in 2026, including the Binance hack that saw over $6 billion in digital assets stolen.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/6-billion-crypto-heist-heard-190000770.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/f155a28b2443ba97c64e8156ce0066c3ddadb5a0f5fd06fb207d29088af1ca67/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1798127554556_8936.jpg_cd895236939ebdcc48e2d0e86caf12437aad0370d9f474732b66c1ccc1d1b0f0.jpg",
-      "published_at": "2026-12-24T19:00:00Z"
-    },
-    {
-      "id": "e729067e-1941-4cea-8966-ca15ae088a65",
-      "asset": "NVDA",
-      "asset_name": "Nvidia",
-      "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
-      "summary": "Yahoo Finance Executive Editor Brian Sozzi warns investors to stop falling for celebrity CEOs - pointing to Nvidia (NVDA) CEO Jensen Huang and American Express (AXP) CEO Stephen Squeri's lawsuit as cautionary examples - and to focus on business fundamentals instead.",
-      "source": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/f6843f3bcdbb3829cc34e02c350a987a89ba89ce584edfb0aa66bc8f66bf1570/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F261224-tdw-4-al00-01-47-20still004_1478.jpg",
-      "published_at": "2026-12-24T18:37:27Z"
-    },
-    {
-      "id": "65c9d47a-108a-34d4-9a22-1fe7d0c18ada",
-      "asset": "OIL",
-      "asset_name": "WTI Crude",
-      "title": "Crescent Energy or Enterprise Products: The One Dividend Stock I’d Hold for the Next 10 Years",
-      "summary": "Key TakeawaysCrescent Energy held its dividend at $0. 12 a quarter on Nov.",
-      "source": "TIKR",
-      "url": "https://www.tikr.com/blog/crescent-energy-or-enterprise-products-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261224-rr7wfqc4",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/eeb32efbe2c3ea5bfe71b4f19d325ffeee57f68deb8efa7e57ca396842627a6d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F5b1c881a667ac4ab455e330b5a53607e",
-      "published_at": "2026-12-24T18:37:08Z"
     }
   ]
 }
