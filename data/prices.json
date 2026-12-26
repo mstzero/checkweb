@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 23:15 UTC",
+  "last_updated": "2026-12-26 22:33 UTC",
   "total": 37,
   "ok": 37,
   "prices": {
@@ -7,45 +7,45 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "decimals": 0,
-      "price": 49977.41015625,
-      "change": 1.61,
-      "base": 49187.49609375,
+      "price": 49027.390625,
+      "change": -1.66,
+      "base": 49856.12890625,
       "status": "ok"
     },
     "ETH": {
       "symbol": "ETH",
       "name": "Ethereum",
       "decimals": 0,
-      "price": 1592.0999755859375,
-      "change": 2.06,
-      "base": 1559.9957275390625,
+      "price": 1567.9599609375,
+      "change": -1.25,
+      "base": 1587.82470703125,
       "status": "ok"
     },
     "SOL": {
       "symbol": "SOL",
       "name": "Solana",
       "decimals": 2,
-      "price": 61.470001220703125,
-      "change": 0.35,
-      "base": 61.25762939453125,
+      "price": 59.68000030517578,
+      "change": -2.74,
+      "base": 61.361270904541016,
       "status": "ok"
     },
     "BNB": {
       "symbol": "BNB",
       "name": "BNB",
       "decimals": 2,
-      "price": 468.2200012207031,
-      "change": 1.05,
-      "base": 463.3740539550781,
+      "price": 464.05999755859375,
+      "change": -0.77,
+      "base": 467.64031982421875,
       "status": "ok"
     },
     "XRP": {
       "symbol": "XRP",
       "name": "XRP",
       "decimals": 4,
-      "price": 0.8197000026702881,
-      "change": 0.92,
-      "base": 0.8121989965438843,
+      "price": 0.8001999855041504,
+      "change": -2.28,
+      "base": 0.8188530206680298,
       "status": "ok"
     },
     "GOLD": {
@@ -117,17 +117,17 @@
       "name": "US 2Y Yield",
       "decimals": 2,
       "suffix": "%",
-      "price": 4.33,
+      "price": 4.329999923706055,
       "change": -0.12,
-      "base": 4.335,
+      "base": 4.335000038146973,
       "status": "ok"
     },
     "EURUSD": {
       "symbol": "EURUSD",
       "name": "Euro / US Dollar",
       "decimals": 4,
-      "price": 1.0704345703125,
-      "change": 0.28,
+      "price": 1.067463755607605,
+      "change": 0,
       "base": 1.067463755607605,
       "status": "ok"
     },
@@ -144,8 +144,8 @@
       "symbol": "USDJPY",
       "name": "US Dollar / Yen",
       "decimals": 2,
-      "price": 161.8000030517578,
-      "change": -0.01,
+      "price": 161.8090057373047,
+      "change": 0,
       "base": 161.8090057373047,
       "status": "ok"
     },
@@ -243,8 +243,8 @@
       "symbol": "NIKKEI",
       "name": "Japan Nikkei 225",
       "decimals": 2,
-      "price": 60615.390625,
-      "change": 0,
+      "price": 60245.0390625,
+      "change": -0.61,
       "base": 60615.390625,
       "status": "ok"
     },
@@ -252,8 +252,8 @@
       "symbol": "SHCOMP",
       "name": "Shanghai Composite",
       "decimals": 2,
-      "price": 3583.72412109375,
-      "change": 0,
+      "price": 3557.737060546875,
+      "change": -0.73,
       "base": 3583.72412109375,
       "status": "ok"
     },
@@ -333,8 +333,8 @@
       "symbol": "BIST100",
       "name": "BIST 100",
       "decimals": 2,
-      "price": 11094.400390625,
-      "change": 0,
+      "price": 11073.5,
+      "change": -0.19,
       "base": 11094.400390625,
       "status": "ok"
     }
