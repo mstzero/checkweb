@@ -1,29 +1,260 @@
 {
-  "last_updated": "2026-12-31 21:41 UTC",
+  "last_updated": "2027-01-01 02:23 UTC",
   "source": "Yahoo Finance via yfinance",
   "total": 28,
   "news": [
     {
-      "id": "5d1c2b48-54d3-3334-a74c-a9b468daaba4",
-      "asset": "OIL",
-      "asset_name": "WTI Crude",
-      "title": "US stocks stumble to end 2026, down for fourth straight day",
-      "summary": "By Chuck Mikolajczak and Anjana Jayakrishnan Nair NEW YORK, Dec 31 (Reuters) - US stocks stumbled to the finish line of 2026 on Thursday, as each of the main indexes closed lower for a fourth straight",
-      "source": "Reuters",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-headed-weakest-since-144555348.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/7359e1cba930af7c30e3d57671a50382021154c9e668beb1b54b39d7d1c86bb2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fa54912a1a92ccd0bd8bea2d79f394062.jpg_up.jpg",
-      "published_at": "2026-12-31T21:30:21Z"
+      "id": "b32964a9-a4f0-30f2-81d0-0f06b4b6b1da",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "Quanta Services' $63.7 Billion Backlog, Explained",
+      "summary": "This AI power play still has a bright future.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/31/quanta-services-637-billion-backlog-explained/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/6a25a3c3c67c1334a8b91c981637242f687721c68bea1aad21434fb2f1366427/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F096b56bab9aadd00b40aade94093e802.jpg",
+      "published_at": "2027-01-01T01:57:01Z"
     },
     {
-      "id": "5e777ac3-1023-3361-8a47-48a8bd65f11c",
+      "id": "e1074ba3-096e-39d0-afac-08e9ab3ee5fd",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
+      "summary": "A look at how chip stocks fared after similarly awful quarters makes a good case for keeping a position in the fund small.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/31/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quarters-ever/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/2ad43355bdd02f77132d172be5fa392936ec7c68febc971befaf7fffbebddbc4/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F9ceadb9e803052e5f2509f8017ec83e8.jpg",
+      "published_at": "2027-01-01T01:57:01Z"
+    },
+    {
+      "id": "d33be53b-84d1-3345-ad65-9b0289f8cb4c",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "Why JetBlue Stock Dived by Almost 14% Today",
+      "summary": "The price of its No. 1 input jumped that day.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/31/why-jetblue-stock-dived-by-almost-14-today/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/26491e415f0f9b19a82a8100ff0d99d2bc08c6cb7dd4e7033060c7447f8e4fab/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F5f0113c5108a81b794501196d6d356cc.jpg",
+      "published_at": "2027-01-01T01:30:35Z"
+    },
+    {
+      "id": "af3df258-ca84-3727-bb6d-79e1a806aa24",
+      "asset": "BTC",
+      "asset_name": "Bitcoin",
+      "title": "MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line",
+      "summary": "MicroStrategy starts daily dividends on STRF, STRK, and STRD in 2027. New MSTR share sales are funding STRC buybacks.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/?utm_source=yahoo&utm_medium=syndication",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/71f264be200c25b79d22def71d17a3725bdbcaa2391675cf3fc491cf6bf5f634/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F638c730de7350b0a7c3c65391c35dbea.png",
+      "published_at": "2027-01-01T01:25:52Z"
+    },
+    {
+      "id": "1cff944d-7771-3c0e-bd59-21e65dc3f274",
+      "asset": "GOLD",
+      "asset_name": "Gold",
+      "title": "Why Hycroft Mining Stock Eked out a Gain on Thursday",
+      "summary": "This was a knock-on effect of President Trump's new copper tariff.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/31/why-hycroft-mining-stock-eked-out-a-gain-on-thursday/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/0c9fe7aadeafcad0c3231a5e9d9fa57f0bd909a54e254e16229c2cdb2de76073/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F14b2916cfe1229ac64252457334bae28.jpg",
+      "published_at": "2027-01-01T01:08:15Z"
+    },
+    {
+      "id": "42e16097-bad5-387c-8fd9-294c79796c71",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
+      "summary": "Wall Street's fear gauge spiked, retreated, and jumped again. These weeks showed that trying to sell and buy back in can cause trouble.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/a7aec67c3d6d14220822101f7633af8cb7a480af7cc446d9ff898088cb2d5f63/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Ffb587bc8748337ceec1ae9e24e0b429d.jpg",
+      "published_at": "2027-01-01T00:50:02Z"
+    },
+    {
+      "id": "71d52080-b111-3251-88d4-279c438cc593",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "Why Savara Stock Flatlined on Thursday",
+      "summary": "A regulatory decision on the biotech's leading drug candidate has been delayed.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/31/why-savara-stock-flatlined-on-thursday/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/e86c11419831ada39de3587c85193485c36c8b7e0b492414c68f794dcc249a35/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F9671068131276166e90259c24db6d864.jpg_up.jpg",
+      "published_at": "2027-01-01T00:24:21Z"
+    },
+    {
+      "id": "d022e40d-4d58-3c93-b242-4797127ae64c",
+      "asset": "AAPL",
+      "asset_name": "Apple",
+      "title": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory",
+      "summary": "Apple (NasdaqGS:AAPL) is facing surging memory procurement costs alongside a sizeable inventory build-up across recent hardware cycles. The heavier memory stocking effort is centered on key suppliers including Micron Technology and Samsung Electronics, concentrating order exposure. Supply chain data signals a rising volume of DRAM and NAND components held by Apple relative to recent shipment trends. Apple's higher memory costs and stockpiling choices matter, but they sit alongside several...",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-carrying-record-14-001111132.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/a8115d13caf915defe9aceb9fcc43181bf54df3a1ef00f7b21aa421688b07de9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe310d00bc0394cb83a4f9bd140ba5422.jpg",
+      "published_at": "2027-01-01T00:11:11Z"
+    },
+    {
+      "id": "2a3ef44a-7f8d-3e19-878f-cbbbbabdb675",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+      "summary": "Space Exploration Technologies is getting the chips it needs at a critical time in its AI data center infrastructure expansion.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/d0427616674d716d76127632b1c0bc89a6259b3f6b5dd8dbfd1b840f9760e57a/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F70783c9744c6827c1593b09587310c71.jpg",
+      "published_at": "2027-01-01T00:05:01Z"
+    },
+    {
+      "id": "0f732509-409e-3a0c-9d62-97f5c9c390dc",
       "asset": "OIL",
       "asset_name": "WTI Crude",
-      "title": "Update: US Equity Indexes Fall as Trade Tensions Escalate, Middle East Risks Resurface",
-      "summary": "(Updates with latest market prices, updated oil prices, world market index updates, and corporate eq",
+      "title": "Libya’s Oil Revival Faces a Crisis of Confidence",
+      "summary": "Despite renewed interest from IOCs, Libya is struggling to sustain existing production, with forced shutdowns costing the country $0.5 billion in 2026",
+      "source": "Oilprice.com",
+      "url": "https://finance.yahoo.com/energy/articles/libya-oil-revival-faces-crisis-000000404.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/78efbe3b54a2c3b362c96d3d2b6f7f7fb97620551814e61959cf25bddf74e7d1/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Foilprice.com%2F867d656296a34b67c220fe1c7fa0e81d.jpg",
+      "published_at": "2027-01-01T00:00:00Z"
+    },
+    {
+      "id": "d6b30aa7-6978-31f1-a54b-7dfb9c5381d4",
+      "asset": "GOLD",
+      "asset_name": "Gold",
+      "title": "A 53-Year-Old Bought $80,000 of a Gold Stock in 2013 That Paid Her $1,414 a Year. Now 66, After 13 Raises in a Row, She Collects $3,456 a Year, and Her Shares Are Worth About $503,800",
+      "summary": "A 53-year-old put $80,000 into Franco-Nevada at the end of 2013. Now 66, she collects about $3,456 a year in dividends, and her shares were worth about $503,800 as of the Dec. 24, 2026 close.",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/personal-finance/2026/12/31/a-53-year-old-bought-80000-of-a-gold-stock-in-2013-that-paid-her-1414-a-year-now-66-after-13-raises-in-a-row-she-collects-3456-a-year-and-her-shares-are-worth-about-503800/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/505eeb7840135cf183631a50a51d8a26ac76e23b7b27b94e976a7c7a5a4fae9c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F2a1cef1038f57f03d58d3eb6eb81a19a.jpg",
+      "published_at": "2026-12-31T23:39:00Z"
+    },
+    {
+      "id": "f54b79ae-10e0-3cbe-b624-0d30403f59cf",
+      "asset": "OIL",
+      "asset_name": "WTI Crude",
+      "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
+      "summary": "On Dec. 31, 2026, JetBlue shares tumbled as jet fuel costs climbed, with heavy short interest adding to the volatility.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes-airline-margins/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/821ac3a11c0236c1d383b4ddbe6f4e03993f494a39293f7c70b14b991f3d3074/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fd6bc6767509013309f39ed1f4cbea485.jpg",
+      "published_at": "2026-12-31T23:19:46Z"
+    },
+    {
+      "id": "456d5e00-71a4-3f76-9f88-3fa74d5b9f72",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+      "summary": "Nvidia could spring a big surprise in the New Year.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-2027/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/91523a690559ea22de332c82281fb6c564ec374abe99e19ddaa2182137c699e1/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F0cc8171fb025b91fc1444e1e0655a150.jpg",
+      "published_at": "2026-12-31T22:53:01Z"
+    },
+    {
+      "id": "240813e9-8bc6-3ebc-9713-b408722736a6",
+      "asset": "NVDA",
+      "asset_name": "Nvidia",
+      "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+      "summary": "Today, Dec. 31, 2026, Nvidia shares slid as investors weighed semiconductor chip export-compliance scrutiny.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/6e66116a91d3fb321c59c0b01150328b31a21483d7b33b3df39e0b3480f4c88b/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fad00584fb3711c68ba684033a8a736d7.jpg",
+      "published_at": "2026-12-31T22:39:21Z"
+    },
+    {
+      "id": "59e87ee6-7fac-3971-a663-af949a69446e",
+      "asset": "AAPL",
+      "asset_name": "Apple",
+      "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
+      "summary": "MercadoLibre posted about $38.5 billion in revenue over the 12 months ended Sept. 30, 2026, while Shopify reported about $14.2 billion over the same span.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/31/mercadolibre-vs-shopify-which-stock-is-a-better-buy-for-2027/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/348f8fae7d409da830a9534e543bbac007c6d4850dfdd50ff0d9d77d937df8e4/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F5bb771a1cad0b4cfe070bebb04f68872.jpg",
+      "published_at": "2026-12-31T22:36:02Z"
+    },
+    {
+      "id": "c76d9a58-9298-4885-a574-9656b34f4f2b",
+      "asset": "TSLA",
+      "asset_name": "Tesla",
+      "title": "Gary Marcus calls Tesla's robot soccer 'great demo' but is skeptical about AGI",
+      "summary": "Gary Marcus, founder of Robust.AI and Geometric Intelligence, joins Yahoo Finance's Deirdre Bosa to discuss how AI is not yet smarter than the smartest human, despite talk that AGI could arrive in 2027.",
+      "source": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/gary-marcus-calls-teslas-robot-soccer-great-demo-but-is-skeptical-about-agi-222209755.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/5a21fd8ce537999ef1ab92d9d48eafb12abce25531167ffa415a16575c4392a2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fe598ddd5-9530-4840-a4af-83eb28d5719e_4260.jpeg",
+      "published_at": "2026-12-31T22:22:09Z"
+    },
+    {
+      "id": "32cf51ec-c301-349e-a8a1-7e5df9996d8d",
+      "asset": "BTC",
+      "asset_name": "Bitcoin",
+      "title": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?",
+      "summary": "Bitcoin's latest pullback caps a difficult year for cryptocurrencies, with monetary policy, institutional demand, and emerging security risks shaping the outlook for 2027.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/3c4845c21daa3c582e1f455706fa3d95aa877d5f46f1f207cca19cb73df6d660/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F3d326d0fb0802cad35c4e7fe8a731430.jpg",
+      "published_at": "2026-12-31T22:14:04Z"
+    },
+    {
+      "id": "fe037b3f-ab89-3cc5-8536-4386c7aa0860",
+      "asset": "OIL",
+      "asset_name": "WTI Crude",
+      "title": "Shipping Route Disruptions Might Change The Case For Investing In Nordic American Tankers Stock",
+      "summary": "Recent conflict around the Strait of Hormuz and broader turmoil affecting Iran and Russia related routes have pushed crude shipping charter rates higher, supporting Nordic American Tankers' current operating environment and dividend payouts. The business is effectively monetizing route disruption risk, as tight vessel supply and redirected crude flows translate into stronger day rates for its tanker fleet and reinforce its dividend-focused model. We will look at how Nordic American Tankers'...",
+      "source": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/shipping-route-disruptions-might-change-220546344.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/caa8d29d091255ca141250b88aaa1a48fb817578856d0d70fab3d8d474464728/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F67885479098ef92882ca7baf0fcdb08a.jpg",
+      "published_at": "2026-12-31T22:05:46Z"
+    },
+    {
+      "id": "70a6d3fc-b630-3b02-b0dc-b73c25373710",
+      "asset": "OIL",
+      "asset_name": "WTI Crude",
+      "title": "Update: Equities Fall on Last Day of 2026 as Oil Jumps",
+      "summary": "(Updates with market moves and other changes, if any.) US stocks fell Thursday, capping a volatil",
       "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-trade-212916372.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-last-day-2026-215643824.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/1871dcd490eca5a43e9fd18d193a2e0d3659c5925a206492c4df14823a35f252/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmt_newswires_premium_news_706%2F2475a8618428bf41d7b045240805a142.jpg_up.jpg",
+      "published_at": "2026-12-31T21:56:43Z"
+    },
+    {
+      "id": "2f6b884a-fa25-3dcd-830b-8192bb584bc0",
+      "asset": "GOLD",
+      "asset_name": "Gold",
+      "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
+      "summary": "A sharp rise in oil prices and renewed geopolitical uncertainty rattled markets, complicating the outlook for stocks heading into the new year.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/1ca7050f29f8991fbec5b6bcfcf036b10e66258736360b335e108e79114ee02f/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F23656426607f9c463cf6fc3749fc06b6.jpg",
+      "published_at": "2026-12-31T21:49:41Z"
+    },
+    {
+      "id": "02492892-2991-37e8-bbc9-1190a56216b6",
+      "asset": "TSLA",
+      "asset_name": "Tesla",
+      "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
+      "summary": "Investing.com -- Tesla gave its newest humanoid robot a chance to show off its footwork Thursday. A better clue to how Optimus might earn its keep came when it reached for something and missed.",
+      "source": "Investing.com",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-gen-3-optimus-robot-214608550.html",
       "thumbnail": "",
-      "published_at": "2026-12-31T21:29:16Z"
+      "published_at": "2026-12-31T21:46:08Z"
+    },
+    {
+      "id": "68aeefd1-4af4-3d2c-84e6-3fc0de952515",
+      "asset": "MSFT",
+      "asset_name": "Microsoft",
+      "title": "Microsoft (MSFT) Declines More Than Market: Some Information for Investors",
+      "summary": "In the closing of the recent trading day, Microsoft (MSFT) stood at $457.11, denoting a -1.09% move from the preceding trading day.",
+      "source": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-declines-more-market-214503765.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/0ac6f6a5c8fa0f177fb7c5427e08a60b51fcfad915aa57a79fa6461113e6cc1d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F5ecaf2a9bf082a5f3a554e6526b34be0.jpg_up.jpg",
+      "published_at": "2026-12-31T21:45:03Z"
+    },
+    {
+      "id": "f200ed71-469b-3719-8f59-b10f3b01338e",
+      "asset": "BTC",
+      "asset_name": "Bitcoin",
+      "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+      "summary": "The “bear market in diversification” continues to live up to its name.",
+      "source": "Bloomberg",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spread-bets-investing-again-trails-214404534.html",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/975d4d0d5bf3517e798fd41df3c4d4c4d9bbb61e8124273077fc38f61dd968ee/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2Fd2dd5d7cfc8d572808ac9d89ea5572a2.jpg",
+      "published_at": "2026-12-31T21:44:04Z"
     },
     {
       "id": "e29192a4-b340-3dbb-877c-1a526d1c9c7a",
@@ -37,59 +268,15 @@
       "published_at": "2026-12-31T21:20:02Z"
     },
     {
-      "id": "579191cf-9e16-3e45-90cc-f26aef249d9a",
-      "asset": "OIL",
-      "asset_name": "WTI Crude",
-      "title": "US Equity Markets End Lower Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban",
-      "summary": "US equity indexes ended lower Thursday as China opposed President Donald Trump's decision to enact a",
-      "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-211152322.html",
-      "thumbnail": "",
-      "published_at": "2026-12-31T21:11:52Z"
-    },
-    {
-      "id": "bd3efceb-9df7-38d1-a6a5-29f032e5dcf4",
-      "asset": "OIL",
-      "asset_name": "WTI Crude",
-      "title": "Prospects of Renewed Attacks on Iran Are Rising. Oil Jumped and Stocks Fell to Close the Year.",
-      "summary": "U.S. stocks fell for a fourth consecutive session as officials discussed possible renewed strikes against Iran, sending Brent crude above $90 and raising concerns about further escalation.",
-      "source": "International Business Times",
-      "url": "https://www.ibtimes.com/stocks-fall-renewed-iran-strikes-push-oil-above-90-3811481",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/435250f93c6dfc021a981840a70cc9e1d132c28132b926d4ff93411368c32009/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finternational_business_times_990%2F22d1cba4baf239e4abb36e75046f8e62.jpg",
-      "published_at": "2026-12-31T21:07:47Z"
-    },
-    {
-      "id": "db243181-4df8-3477-85b5-667543af11cc",
-      "asset": "NVDA",
-      "asset_name": "Nvidia",
-      "title": "Is T. Rowe Price Group (TROW) Below Fair Value On Weaker Momentum?",
-      "summary": "T. Rowe Price Group (TROW) is back in focus after its flagship Growth Stock Fund shifted capital within its tech holdings, trimming Alphabet and adding to NVIDIA to reflect evolving AI convictions. Recent trading tells a more cautious story. T. Rowe Price Group’s shares closed at US$92.60 after a 30 day share price return that declined 12.02%, while the year to date move is down 11.50% and the 1 year total shareholder return has slipped 4.60%, pointing to fading momentum despite a slightly...",
-      "source": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-group-trow-210745020.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/ebf33b4a75a70fff2a0689ef7879ac5d4968052312dab4c2451b97efdea24aa3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F5652e003ce20650c0d1df3161dc4c3c0.jpg",
-      "published_at": "2026-12-31T21:07:45Z"
-    },
-    {
       "id": "71d875d0-7c81-3a63-a853-202a7dfeca9f",
-      "asset": "NVDA",
-      "asset_name": "Nvidia",
+      "asset": "MSFT",
+      "asset_name": "Microsoft",
       "title": "Opinion: “The Next Bailout” Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry",
       "summary": "Key TakeawaysNvidia (NVDA) generated $96. 7 billion in free cash flow in fiscal 2026, while Microsoft (MSFT) generated $67 billion.",
       "source": "TIKR",
       "url": "https://www.tikr.com/blog/opinion-the-next-bailout-will-be-for-altman-huang-and-nadella-per-scott-galloway-nvidia-and-microsoft-holders-should-worry?ref=yahoofinance&tlnk=yf-261231-pg2xf73c",
       "thumbnail": "https://s.yimg.com/lo/mysterio/api/a35e14b230cd2b8be755623a43a9cb1b576a5f8427e3cf2086250f3a69db436a/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F8a8ad84a55184b1efd2d7e8d9acd93b9",
       "published_at": "2026-12-31T21:07:14Z"
-    },
-    {
-      "id": "37b954fe-84de-3764-853f-88725f51d48e",
-      "asset": "NVDA",
-      "asset_name": "Nvidia",
-      "title": "Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning",
-      "summary": "Nvidia stock lost about 28% in 2026 as sales doubled. See why one analyst warns of $95 and why Nvidia disagrees.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/nvidia-stock-worst-year-95-warning/?utm_source=yahoo&utm_medium=syndication",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/57dd12d1833f3786508cd40dea9744c513ffa0573caf248754e04c7d5d485789/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F30be5e5d84edbe34982ec65b27b94b2b.jpg",
-      "published_at": "2026-12-31T21:00:40Z"
     },
     {
       "id": "42c5cc48-1b94-32dd-9736-46df0ed68231",
@@ -114,28 +301,6 @@
       "published_at": "2026-12-31T20:47:00Z"
     },
     {
-      "id": "b92cda32-7a1c-35dd-b2eb-dc04bc24bdde",
-      "asset": "NVDA",
-      "asset_name": "Nvidia",
-      "title": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End",
-      "summary": "The stock has experienced massive volatility as it closes out 2026 but is expected to see strong earnings growth in the year ahead.",
-      "source": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/31/prediction-a-usd10-000-investment-in-nvidia-on-the-first-trading-day-of-2027-will-be-worth-this-much-by-year-s-end/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/3e97bf404bf0bad928b4f1ca1cb11543e711411e2413b545295f2b58e2e90bb2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F9ba385246122160ed862052cf5219636.jpg",
-      "published_at": "2026-12-31T20:44:02Z"
-    },
-    {
-      "id": "eefc4753-8032-3b44-9e01-eed336076e77",
-      "asset": "OIL",
-      "asset_name": "WTI Crude",
-      "title": "Chemical Companies Face Another Tough Year Following 'Turbulent' 2026, TPH Says",
-      "summary": "US chemical companies face another challenging year following a \"turbulent\" 2026, with earnings like",
-      "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/chemical-companies-face-another-tough-204120607.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/e917c892c72e363a5c336ca23fac26381e3ab0ceb9d08cf349ff0189c7abaae5/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmt_newswires_premium_news_706%2F70d61f21fe414f713b74a76e5f8b2d81.jpg_up.jpg",
-      "published_at": "2026-12-31T20:41:20Z"
-    },
-    {
       "id": "c816f7af-1aa9-390a-ad0b-3350bc09eb97",
       "asset": "TSLA",
       "asset_name": "Tesla",
@@ -145,171 +310,6 @@
       "url": "https://www.tikr.com/blog/teslas-robotaxi-fleet-passes-20-million-autonomous-miles-so-when-do-the-miles-show-up-in-revenue?ref=yahoofinance&tlnk=yf-261231-jhx96934",
       "thumbnail": "https://s.yimg.com/lo/mysterio/api/80e759af0cc6580b118291841d81b36282e25fbc58f743b9cac679af4aedbf5d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F17ef66ab72bdf7a5f04e2cf6f5a41989",
       "published_at": "2026-12-31T20:26:08Z"
-    },
-    {
-      "id": "e34557db-58e3-39ac-8d2c-75574ab8cfb2",
-      "asset": "TSLA",
-      "asset_name": "Tesla",
-      "title": "Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It",
-      "summary": "Key TakeawaysOn Dec. 30, Elon Musk said SpaceX’s new Grok model beats every publicly released frontier model on some of Tesla’s and SpaceX’s own engineering benchmarks.",
-      "source": "TIKR",
-      "url": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/4ec91685245d9b4052db2bdf27948d5e4435ce9239b74eeb62d4d7f7de2d9c28/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fad470dcefd47c8628dbf40d44dceea8e",
-      "published_at": "2026-12-31T20:20:56Z"
-    },
-    {
-      "id": "c3671033-da67-3c6b-a5cd-3084dee79cbb",
-      "asset": "SPY",
-      "asset_name": "S&P 500 ETF",
-      "title": "Roth Conversions: Your Tax Bracket Is Only A Start",
-      "summary": "If you have stopped working, or will soon, and much of your savings sits in a traditional IRA, the last days of the year decide this year's Roth conversion. What moves before the year ends counts as this year's income. The common advice is to convert up to the top of your tax bracket. That is a start, but the right amount also turns on your low-income years, Medicare, and what your children would pay on an inherited IRA.",
-      "source": "Trefis",
-      "url": "https://www.trefis.com/stock/spy/articles/640824/roth-conversion-sweet-spot-medicare-costs-more-above-218-000/2026-12-31",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/da56b657f59dd53d1d1c22c0ed87f8a330ecd50cf8cc2c07b8895d0609ade5bd/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F7c151cac94c08a74e34902da8c68a776.jpg",
-      "published_at": "2026-12-31T20:15:06Z"
-    },
-    {
-      "id": "2d13971d-5433-3f6d-8211-7109c5b8f416",
-      "asset": "BTC",
-      "asset_name": "Bitcoin",
-      "title": "Sector Update: Financial Stocks Decline Late Afternoon",
-      "summary": "Financial stocks fell in late Thursday afternoon trading with the NYSE Financial Index dropping 1.1%",
-      "source": "MT Newswires",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-afternoon-201314422.html",
-      "thumbnail": "",
-      "published_at": "2026-12-31T20:13:14Z"
-    },
-    {
-      "id": "f80fe981-e39b-3fa3-a171-cde5d83089bb",
-      "asset": "NVDA",
-      "asset_name": "Nvidia",
-      "title": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027",
-      "summary": "Investing.com – Very few companies are likely to have as much influence over financial markets in 2027 as Nvidia and Anthropic.",
-      "source": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-nvidia-anthropic-6-stocks-201228939.html",
-      "thumbnail": "",
-      "published_at": "2026-12-31T20:12:28Z"
-    },
-    {
-      "id": "f6f7f243-49c9-3a23-85be-0ccad869f2e6",
-      "asset": "SPY",
-      "asset_name": "S&P 500 ETF",
-      "title": "AI Boom Or Bust? Plan $1 Million For Both",
-      "summary": "Say you have $1 million, and you are about to live on it. In 2027, AI stocks could boom or break. Prices could cool or keep rising. No one knows which. So we tested a plain mix of stocks, Treasuries and a little gold.",
-      "source": "Trefis",
-      "url": "https://www.trefis.com/stock/spy/articles/638767/when-tech-stocks-fell-in-2022-stocks-vs-a-mix-with-treasuries-and-gold/2026-12-31",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/10da7bf2a3ae33c3e790608091fdc3349233a7471600c6e8417ae00da989a9b4/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F630e2d92b38183f8efda3ce6d3458641.jpg",
-      "published_at": "2026-12-31T20:10:24Z"
-    },
-    {
-      "id": "d6d1defd-aa83-3272-b3b5-38d7484fba77",
-      "asset": "NVDA",
-      "asset_name": "Nvidia",
-      "title": "My Top 3 Dividend Stocks to Buy for 2027 and Hold Forever",
-      "summary": "These Dividend Kings are built to reward patient investors for decades.",
-      "source": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/31/my-top-3-dividend-stocks-to-buy-for-2027-and-hold-forever/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/fceec66a516ea023cff78b626b407c7bfcd6a8884aebd9caaa55e9c00eb23270/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fcae7d7366a7a6e0ed3d78d5af07596ce.jpg",
-      "published_at": "2026-12-31T20:08:02Z"
-    },
-    {
-      "id": "4d2432d3-7dde-3be1-b9e3-842f4882ab14",
-      "asset": "NVDA",
-      "asset_name": "Nvidia",
-      "title": "Rocket Lab's Biggest Business Isn't Rockets",
-      "summary": "For investors who are willing to look at the opportunity from a long-term perspective, I think the stock is well worth considering.",
-      "source": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/31/rocket-lab-s-biggest-business-isn-t-rockets/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/485792f43600cde6bd37bf2c247cdc804e8dcdb8f4a96299d1fefef72b109c8a/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F4bb88209844739c2d86a87f8498e5ec1.jpg",
-      "published_at": "2026-12-31T20:08:02Z"
-    },
-    {
-      "id": "38653662-6887-3c91-a990-7d119a5a2d10",
-      "asset": "MSFT",
-      "asset_name": "Microsoft",
-      "title": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock",
-      "summary": "IonQ’s (IONQ) index inclusion is not why I’m Bullish on the stock, even if its recent rally suggests Wall Street is treating it like the main event. The U.S.-based quantum computing company is set to join the S&P MidCap 400 Index before the market opens on January 4, 2027, per an S&P Dow Jones Indices press release on December 28. This sent IONQ shares jumping 8.4% to close at $32.05 in regular trading on December 29, before adding another 5.8% to close at $33.92 on December 30, a roughly 15% tw",
-      "source": "TipRanks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-index-inclusion-not-why-200718128.html",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/885e9c668ee90f41087889d893f4cd8277404a575b08580c037e76d647e363d4/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftipranks_452%2Fc59ab982418ff45bc842295e1f2e73bf.png_up.jpg",
-      "published_at": "2026-12-31T20:07:18Z"
-    },
-    {
-      "id": "50cae20f-ef63-3fc8-a1e3-98c30bc95b0a",
-      "asset": "SPY",
-      "asset_name": "S&P 500 ETF",
-      "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-      "summary": "The US economy may be growing at just 0.8% a year, by the Atlanta Fed's latest estimate. You might expect the Fed to cut interest rates. It is raising them. In most past cases like this, stocks fell hard.",
-      "source": "Trefis",
-      "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/d678ee7f43f27888db77250aaffbca319b035b27df1cc089a0887a41c04c59e1/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F52d97fecf5aa5392b18fea2e575d7c65.jpg",
-      "published_at": "2026-12-31T20:05:12Z"
-    },
-    {
-      "id": "21f6b7f8-a2c7-39dc-87ef-71d31e11e2b8",
-      "asset": "SPY",
-      "asset_name": "S&P 500 ETF",
-      "title": "How the Mag 7 became the Lag 7 in 2026",
-      "summary": "Investing.com -- An investor who put $1,000 into each of the Magnificent Seven stocks at the start of 2026 would have gone into the year’s final trading day with a $31 loss.",
-      "source": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html",
-      "thumbnail": "",
-      "published_at": "2026-12-31T20:00:52Z"
-    },
-    {
-      "id": "7a0349b6-ee91-3d00-bc89-93cfdaa29145",
-      "asset": "GOLD",
-      "asset_name": "Gold",
-      "title": "BC-Gold-Silver",
-      "summary": "NEW YORK (AP) — Futures trading on the NY Merc Thursday:Open High Low Settle Chg.'s open int 371,268 up 959  SILVER  5,000 troy oz.",
-      "source": "Associated Press",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200015477.html",
-      "thumbnail": "",
-      "published_at": "2026-12-31T20:00:15Z"
-    },
-    {
-      "id": "c80c6a05-e160-34d9-b10d-b90456553eab",
-      "asset": "SPY",
-      "asset_name": "S&P 500 ETF",
-      "title": "$20 Of 'Home Alone' Era Groceries Costs $48 Now",
-      "summary": "In \"Home Alone,\" eight-year-old Kevin buys his own groceries for just under twenty dollars. The film opened in November 1990. Groceries that cost you $20 then cost about $48 today. But the average worker's hourly pay rose even more.",
-      "source": "Trefis",
-      "url": "https://www.trefis.com/stock/spy/articles/638630/20-of-home-alone-era-groceries-costs-48-now/2026-12-31",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/1f4a0302e3d0c843583dce2cad100dea378cd24817481decb829666800981ef4/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F2b4b63e49ef11f24c23518723666d661.jpg",
-      "published_at": "2026-12-31T20:00:07Z"
-    },
-    {
-      "id": "7fd22eb0-c733-3205-ad3b-31c0ff624fc0",
-      "asset": "MSFT",
-      "asset_name": "Microsoft",
-      "title": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide",
-      "summary": "A transceiver maker riding the AI data center boom just asked shareholders for more room to issue stock, and the shares are bleeding. Is this a buying chance or a dilution warning that bulls keep ignoring?",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/31/applied-optoelectronics-falls-4-as-it-sets-a-shareholder-vote-to-raise-its-authorized-share-count-extending-a-31-monthly-slide/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/9e2c448977d2019ed7aed8f5bf4af23a1e3c9c57a9c3e71e270df3a566b0ea31/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F83c597fdd93a0ae3e24978750aa03289.jpg_up.jpg",
-      "published_at": "2026-12-31T19:53:37Z"
-    },
-    {
-      "id": "076c84f7-3bba-3bf6-bdbd-b0f38bd55e8d",
-      "asset": "BTC",
-      "asset_name": "Bitcoin",
-      "title": "Gemini Predicts How Much of XRP’s Lost Value It Could Recover by 2028",
-      "summary": "Even the most bullish AI forecast for XRP leaves a surprising gap, because swelling supply changes the math on what a full recovery really takes. Which of Gemini's three scenarios gets closest, and what would have to go right first?",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/31/gemini-predicts-how-much-of-xrps-lost-value-it-could-recover-by-2028/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/95f7c2ed037a8ba08cfbe9259a79ec2708794dd204cb2b0a359e6f196a7a1484/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fe79d4877059ad5e4c5c2332fcb13d335.jpg",
-      "published_at": "2026-12-31T19:51:53Z"
-    },
-    {
-      "id": "8096a50b-9a08-3c29-aa8c-dce187551d27",
-      "asset": "NVDA",
-      "asset_name": "Nvidia",
-      "title": "Millions of Kids Just Got 2 Free Shares of SpaceX. Here's What Parents Should Do Next.",
-      "summary": "A surprise stock gift could be most valuable as a nudge to start investing for the long haul.",
-      "source": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/31/millions-of-kids-just-got-2-free-shares-of-spacex-here-s-what-parents-should-do-next/",
-      "thumbnail": "https://s.yimg.com/lo/mysterio/api/a6352e61fb583aea4f6b34a795b41a17eebe9123d72f0aa21db778c3b781899b/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F4c709482790c0b0d04945bcdbe7d9aaa.png",
-      "published_at": "2026-12-31T19:50:02Z"
     }
   ]
 }
