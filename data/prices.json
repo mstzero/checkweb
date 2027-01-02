@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 23:57 UTC",
+  "last_updated": "2027-01-02 00:23 UTC",
   "total": 37,
   "ok": 37,
   "prices": {
@@ -7,45 +7,45 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "decimals": 0,
-      "price": 49321.51953125,
-      "change": -1.23,
-      "base": 49938.203125,
+      "price": 46780.75,
+      "change": 0,
+      "base": 46780.75,
       "status": "ok"
     },
     "ETH": {
       "symbol": "ETH",
       "name": "Ethereum",
       "decimals": 0,
-      "price": 1597.0999755859375,
-      "change": 0.16,
-      "base": 1594.556884765625,
+      "price": 1533.52001953125,
+      "change": 0,
+      "base": 1533.52001953125,
       "status": "ok"
     },
     "SOL": {
       "symbol": "SOL",
       "name": "Solana",
       "decimals": 2,
-      "price": 59.779998779296875,
-      "change": -0.97,
-      "base": 60.36581802368164,
+      "price": 57.59000015258789,
+      "change": 0,
+      "base": 57.59000015258789,
       "status": "ok"
     },
     "BNB": {
       "symbol": "BNB",
       "name": "BNB",
       "decimals": 2,
-      "price": 463.07000732421875,
-      "change": -0.06,
-      "base": 463.3440856933594,
+      "price": 444.1499938964844,
+      "change": 0,
+      "base": 444.1499938964844,
       "status": "ok"
     },
     "XRP": {
       "symbol": "XRP",
       "name": "XRP",
       "decimals": 4,
-      "price": 0.7390999794006348,
-      "change": -2.35,
-      "base": 0.7569190263748169,
+      "price": 0.7222999930381775,
+      "change": 0,
+      "base": 0.7222999930381775,
       "status": "ok"
     },
     "GOLD": {
@@ -97,8 +97,8 @@
       "symbol": "DXY",
       "name": "Dollar Index",
       "decimals": 2,
-      "price": 107.4469985961914,
-      "change": 0.42,
+      "price": 107.44000244140625,
+      "change": 0.41,
       "base": 107.0,
       "status": "ok"
     },
@@ -126,36 +126,36 @@
       "symbol": "EURUSD",
       "name": "Euro / US Dollar",
       "decimals": 4,
-      "price": 1.0539628267288208,
-      "change": -0.84,
-      "base": 1.062925100326538,
+      "price": 1.059714913368225,
+      "change": 0,
+      "base": 1.059714913368225,
       "status": "ok"
     },
     "GBPUSD": {
       "symbol": "GBPUSD",
       "name": "British Pound / US Dollar",
       "decimals": 4,
-      "price": 1.2677162885665894,
-      "change": -0.43,
-      "base": 1.273236632347107,
+      "price": 1.2700831890106201,
+      "change": 0,
+      "base": 1.2700831890106201,
       "status": "ok"
     },
     "USDJPY": {
       "symbol": "USDJPY",
       "name": "US Dollar / Yen",
       "decimals": 2,
-      "price": 162.75,
-      "change": 0.23,
-      "base": 162.378,
+      "price": 162.427001953125,
+      "change": 0,
+      "base": 162.427001953125,
       "status": "ok"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "US Dollar / Turkish Lira",
       "decimals": 2,
-      "price": 51.82939910888672,
-      "change": 0.26,
-      "base": 51.69309997558594,
+      "price": 51.78879928588867,
+      "change": 0,
+      "base": 51.78879928588867,
       "status": "ok"
     },
     "SPY": {
@@ -225,7 +225,7 @@
       "symbol": "FTSE",
       "name": "UK FTSE 100",
       "decimals": 2,
-      "price": 10960.2900390625,
+      "price": 10960.2998046875,
       "change": 0.11,
       "base": 10948.599609375,
       "status": "ok"
@@ -234,8 +234,8 @@
       "symbol": "CAC",
       "name": "France CAC 40",
       "decimals": 2,
-      "price": 8405.009765625,
-      "change": 0,
+      "price": 8377.919921875,
+      "change": -0.32,
       "base": 8405.009765625,
       "status": "ok"
     },
@@ -252,8 +252,8 @@
       "symbol": "SHCOMP",
       "name": "Shanghai Composite",
       "decimals": 2,
-      "price": 3583.569091796875,
-      "change": 0,
+      "price": 3610.971923828125,
+      "change": 0.76,
       "base": 3583.569091796875,
       "status": "ok"
     },
@@ -261,8 +261,8 @@
       "symbol": "HSI",
       "name": "Hong Kong Hang Seng",
       "decimals": 2,
-      "price": 22723.810546875,
-      "change": 0,
+      "price": 22773.48046875,
+      "change": 0.22,
       "base": 22723.810546875,
       "status": "ok"
     },
@@ -333,8 +333,8 @@
       "symbol": "BIST100",
       "name": "BIST 100",
       "decimals": 2,
-      "price": 11516.900390625,
-      "change": 0,
+      "price": 11762.400390625,
+      "change": 2.13,
       "base": 11516.900390625,
       "status": "ok"
     }
